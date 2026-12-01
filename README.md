@@ -66,7 +66,7 @@ Measures are calculated on demand, so every visual responds to the slicers. The 
 - **Trends.** The screenshots show the fraud rate at 2.1%, which is stable across the year with no sustained rise. Month-to-month movement is within normal variation.
 - Risk flags by category. High-risk country share is highest in Hotel & Lodging (38%), Auto & Transportation (38%), and Utilities & Telecom (38%), though Utilities has only 24 cases, so that figure is less reliable.
 
-![image alt]()
+![image alt](https://github.com/abdullateefmusaakanbi-cmd/10nalytic_global_hackathon_2026/blob/5ad9a40a918254f612936a7777220928a97dfa85/Screenshot%202026-11-30%20154455.png)
 ![image alt]()
 
 The fraud report does not contain any environmental data, so the decisions below link the two themes through the card lifecycle, which the report does cover. The environmental benefits are directional. Quantifying them would need inputs the dataset lacks, such as card manufacturing and courier emissions per replacement.
