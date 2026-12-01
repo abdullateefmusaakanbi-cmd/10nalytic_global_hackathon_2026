@@ -1,0 +1,3001 @@
+merchant_id,merchant_category,merchant_country,is_domestic,is_high_risk_country
+MER-00000001,Entertainment & Streaming,USA,1,0
+MER-00000002,Restaurant & Dining,UK,0,0
+MER-00000003,Grocery & Supermarket,Germany,0,0
+MER-00000004,Healthcare & Pharmacy,UK,0,0
+MER-00000005,Travel & Airlines,Netherlands,0,0
+MER-00000006,Gas Station,USA,1,0
+MER-00000007,Home Improvement,USA,1,0
+MER-00000008,Entertainment & Streaming,Mexico,0,0
+MER-00000009,Gas Station,USA,1,0
+MER-00000010,Utilities & Telecom,Spain,0,0
+MER-00000011,Restaurant & Dining,USA,1,0
+MER-00000012,Restaurant & Dining,USA,1,0
+MER-00000013,Grocery & Supermarket,Brazil,0,0
+MER-00000014,Healthcare & Pharmacy,USA,1,0
+MER-00000015,Hotel & Lodging,USA,1,0
+MER-00000016,Online Retail,USA,1,0
+MER-00000017,Online Retail,USA,1,0
+MER-00000018,Travel & Airlines,Germany,0,0
+MER-00000019,Grocery & Supermarket,UK,0,0
+MER-00000020,Online Retail,Netherlands,0,0
+MER-00000021,Home Improvement,India,0,0
+MER-00000022,Clothing & Apparel,Brazil,0,0
+MER-00000023,Healthcare & Pharmacy,Netherlands,0,0
+MER-00000024,Home Improvement,Italy,0,0
+MER-00000025,Financial Services,USA,1,0
+MER-00000026,Entertainment & Streaming,Netherlands,0,0
+MER-00000027,Grocery & Supermarket,USA,1,0
+MER-00000028,Grocery & Supermarket,India,0,0
+MER-00000029,Electronics & Technology,Brazil,0,0
+MER-00000030,Hotel & Lodging,Australia,0,0
+MER-00000031,Hotel & Lodging,Spain,0,0
+MER-00000032,Travel & Airlines,Russia,0,1
+MER-00000033,Grocery & Supermarket,Netherlands,0,0
+MER-00000034,Grocery & Supermarket,Germany,0,0
+MER-00000035,Gas Station,South Africa,0,0
+MER-00000036,Hotel & Lodging,USA,1,0
+MER-00000037,Travel & Airlines,Brazil,0,0
+MER-00000038,Grocery & Supermarket,Australia,0,0
+MER-00000039,Online Retail,China,0,1
+MER-00000040,Gas Station,USA,1,0
+MER-00000041,Restaurant & Dining,USA,1,0
+MER-00000042,Travel & Airlines,USA,1,0
+MER-00000043,Online Retail,France,0,0
+MER-00000044,Electronics & Technology,Canada,0,0
+MER-00000045,Grocery & Supermarket,USA,1,0
+MER-00000046,Gas Station,USA,1,0
+MER-00000047,Travel & Airlines,Netherlands,0,0
+MER-00000048,Entertainment & Streaming,Germany,0,0
+MER-00000049,Clothing & Apparel,France,0,0
+MER-00000050,Online Retail,USA,1,0
+MER-00000051,Home Improvement,UK,0,0
+MER-00000052,Hotel & Lodging,Mexico,0,0
+MER-00000053,Clothing & Apparel,India,0,0
+MER-00000054,Online Retail,Russia,0,1
+MER-00000055,Restaurant & Dining,Mexico,0,0
+MER-00000056,Entertainment & Streaming,USA,1,0
+MER-00000057,Travel & Airlines,USA,1,0
+MER-00000058,Hotel & Lodging,France,0,0
+MER-00000059,Electronics & Technology,USA,1,0
+MER-00000060,Healthcare & Pharmacy,Spain,0,0
+MER-00000061,Gas Station,France,0,0
+MER-00000062,Grocery & Supermarket,Canada,0,0
+MER-00000063,Grocery & Supermarket,Japan,0,0
+MER-00000064,Entertainment & Streaming,France,0,0
+MER-00000065,Travel & Airlines,USA,1,0
+MER-00000066,Online Retail,USA,1,0
+MER-00000067,Grocery & Supermarket,Netherlands,0,0
+MER-00000068,Gas Station,USA,1,0
+MER-00000069,Healthcare & Pharmacy,USA,1,0
+MER-00000070,Gas Station,Canada,0,0
+MER-00000071,Travel & Airlines,France,0,0
+MER-00000072,Online Retail,Canada,0,0
+MER-00000073,Healthcare & Pharmacy,Australia,0,0
+MER-00000074,Electronics & Technology,UK,0,0
+MER-00000075,Home Improvement,Mexico,0,0
+MER-00000076,Auto & Transportation,France,0,0
+MER-00000077,Online Retail,UK,0,0
+MER-00000078,Entertainment & Streaming,Italy,0,0
+MER-00000079,Healthcare & Pharmacy,USA,1,0
+MER-00000080,Travel & Airlines,South Africa,0,0
+MER-00000081,Hotel & Lodging,USA,1,0
+MER-00000082,Electronics & Technology,USA,1,0
+MER-00000083,Clothing & Apparel,USA,1,0
+MER-00000084,Gas Station,Australia,0,0
+MER-00000085,Grocery & Supermarket,USA,1,0
+MER-00000086,Gas Station,USA,1,0
+MER-00000087,Electronics & Technology,USA,1,0
+MER-00000088,Hotel & Lodging,USA,1,0
+MER-00000089,Healthcare & Pharmacy,USA,1,0
+MER-00000090,Entertainment & Streaming,UK,0,0
+MER-00000091,Gas Station,USA,1,0
+MER-00000092,Healthcare & Pharmacy,India,0,0
+MER-00000093,Gas Station,USA,1,0
+MER-00000094,Travel & Airlines,USA,1,0
+MER-00000095,Grocery & Supermarket,USA,1,0
+MER-00000096,Restaurant & Dining,Germany,0,0
+MER-00000097,Hotel & Lodging,Australia,0,0
+MER-00000098,Auto & Transportation,USA,1,0
+MER-00000099,Online Retail,USA,1,0
+MER-00000100,Healthcare & Pharmacy,USA,1,0
+MER-00000101,Clothing & Apparel,India,0,0
+MER-00000102,Restaurant & Dining,UK,0,0
+MER-00000103,Clothing & Apparel,Italy,0,0
+MER-00000104,Healthcare & Pharmacy,Brazil,0,0
+MER-00000105,Gas Station,Germany,0,0
+MER-00000106,Online Retail,UK,0,0
+MER-00000107,Electronics & Technology,Russia,0,1
+MER-00000108,Online Retail,USA,1,0
+MER-00000109,Entertainment & Streaming,USA,1,0
+MER-00000110,Restaurant & Dining,UK,0,0
+MER-00000111,Restaurant & Dining,USA,1,0
+MER-00000112,Electronics & Technology,Italy,0,0
+MER-00000113,Online Retail,USA,1,0
+MER-00000114,Healthcare & Pharmacy,Mexico,0,0
+MER-00000115,Education,Spain,0,0
+MER-00000116,Utilities & Telecom,Australia,0,0
+MER-00000117,Online Retail,Canada,0,0
+MER-00000118,Hotel & Lodging,Nigeria,0,1
+MER-00000119,Restaurant & Dining,Mexico,0,0
+MER-00000120,Hotel & Lodging,USA,1,0
+MER-00000121,Clothing & Apparel,USA,1,0
+MER-00000122,Gas Station,Brazil,0,0
+MER-00000123,Grocery & Supermarket,USA,1,0
+MER-00000124,Online Retail,Germany,0,0
+MER-00000125,Travel & Airlines,Netherlands,0,0
+MER-00000126,Grocery & Supermarket,USA,1,0
+MER-00000127,Online Retail,USA,1,0
+MER-00000128,Gas Station,Italy,0,0
+MER-00000129,Financial Services,Australia,0,0
+MER-00000130,Hotel & Lodging,USA,1,0
+MER-00000131,Healthcare & Pharmacy,USA,1,0
+MER-00000132,Grocery & Supermarket,Nigeria,0,1
+MER-00000133,Grocery & Supermarket,USA,1,0
+MER-00000134,Restaurant & Dining,UK,0,0
+MER-00000135,Grocery & Supermarket,USA,1,0
+MER-00000136,Grocery & Supermarket,UK,0,0
+MER-00000137,Restaurant & Dining,USA,1,0
+MER-00000138,Auto & Transportation,USA,1,0
+MER-00000139,Auto & Transportation,Italy,0,0
+MER-00000140,Hotel & Lodging,Canada,0,0
+MER-00000141,Online Retail,Canada,0,0
+MER-00000142,Online Retail,Nigeria,0,1
+MER-00000143,Education,France,0,0
+MER-00000144,Gas Station,UK,0,0
+MER-00000145,Restaurant & Dining,Netherlands,0,0
+MER-00000146,Healthcare & Pharmacy,China,0,1
+MER-00000147,Entertainment & Streaming,USA,1,0
+MER-00000148,Grocery & Supermarket,USA,1,0
+MER-00000149,Gas Station,Australia,0,0
+MER-00000150,Gas Station,France,0,0
+MER-00000151,Grocery & Supermarket,USA,1,0
+MER-00000152,Entertainment & Streaming,UK,0,0
+MER-00000153,Healthcare & Pharmacy,USA,1,0
+MER-00000154,Healthcare & Pharmacy,USA,1,0
+MER-00000155,Restaurant & Dining,USA,1,0
+MER-00000156,Utilities & Telecom,France,0,0
+MER-00000157,Auto & Transportation,Netherlands,0,0
+MER-00000158,Online Retail,Mexico,0,0
+MER-00000159,Gas Station,USA,1,0
+MER-00000160,Restaurant & Dining,USA,1,0
+MER-00000161,Travel & Airlines,Australia,0,0
+MER-00000162,Entertainment & Streaming,Canada,0,0
+MER-00000163,Grocery & Supermarket,Mexico,0,0
+MER-00000164,Clothing & Apparel,Russia,0,1
+MER-00000165,Gas Station,USA,1,0
+MER-00000166,Clothing & Apparel,USA,1,0
+MER-00000167,Hotel & Lodging,Canada,0,0
+MER-00000168,Travel & Airlines,UK,0,0
+MER-00000169,Gas Station,USA,1,0
+MER-00000170,Hotel & Lodging,USA,1,0
+MER-00000171,Online Retail,Germany,0,0
+MER-00000172,Hotel & Lodging,USA,1,0
+MER-00000173,Home Improvement,USA,1,0
+MER-00000174,Gas Station,India,0,0
+MER-00000175,Electronics & Technology,France,0,0
+MER-00000176,Hotel & Lodging,Brazil,0,0
+MER-00000177,Education,USA,1,0
+MER-00000178,Restaurant & Dining,USA,1,0
+MER-00000179,Clothing & Apparel,Australia,0,0
+MER-00000180,Gas Station,USA,1,0
+MER-00000181,Healthcare & Pharmacy,China,0,1
+MER-00000182,Healthcare & Pharmacy,Netherlands,0,0
+MER-00000183,Online Retail,USA,1,0
+MER-00000184,Online Retail,Brazil,0,0
+MER-00000185,Auto & Transportation,USA,1,0
+MER-00000186,Entertainment & Streaming,USA,1,0
+MER-00000187,Electronics & Technology,USA,1,0
+MER-00000188,Electronics & Technology,South Africa,0,0
+MER-00000189,Restaurant & Dining,Germany,0,0
+MER-00000190,Gas Station,Germany,0,0
+MER-00000191,Gas Station,UK,0,0
+MER-00000192,Hotel & Lodging,USA,1,0
+MER-00000193,Online Retail,UK,0,0
+MER-00000194,Restaurant & Dining,France,0,0
+MER-00000195,Gas Station,Germany,0,0
+MER-00000196,Restaurant & Dining,Canada,0,0
+MER-00000197,Restaurant & Dining,UK,0,0
+MER-00000198,Healthcare & Pharmacy,Italy,0,0
+MER-00000199,Healthcare & Pharmacy,USA,1,0
+MER-00000200,Entertainment & Streaming,Australia,0,0
+MER-00000201,Entertainment & Streaming,UK,0,0
+MER-00000202,Entertainment & Streaming,India,0,0
+MER-00000203,Grocery & Supermarket,USA,1,0
+MER-00000204,Healthcare & Pharmacy,Australia,0,0
+MER-00000205,Home Improvement,USA,1,0
+MER-00000206,Utilities & Telecom,Russia,0,1
+MER-00000207,Grocery & Supermarket,Netherlands,0,0
+MER-00000208,Online Retail,USA,1,0
+MER-00000209,Restaurant & Dining,Spain,0,0
+MER-00000210,Gas Station,USA,1,0
+MER-00000211,Healthcare & Pharmacy,Germany,0,0
+MER-00000212,Online Retail,China,0,1
+MER-00000213,Electronics & Technology,USA,1,0
+MER-00000214,Healthcare & Pharmacy,USA,1,0
+MER-00000215,Restaurant & Dining,USA,1,0
+MER-00000216,Gas Station,UK,0,0
+MER-00000217,Grocery & Supermarket,Spain,0,0
+MER-00000218,Restaurant & Dining,USA,1,0
+MER-00000219,Online Retail,USA,1,0
+MER-00000220,Grocery & Supermarket,UK,0,0
+MER-00000221,Online Retail,USA,1,0
+MER-00000222,Electronics & Technology,Italy,0,0
+MER-00000223,Restaurant & Dining,USA,1,0
+MER-00000224,Grocery & Supermarket,Australia,0,0
+MER-00000225,Home Improvement,USA,1,0
+MER-00000226,Restaurant & Dining,UK,0,0
+MER-00000227,Restaurant & Dining,Brazil,0,0
+MER-00000228,Grocery & Supermarket,UK,0,0
+MER-00000229,Hotel & Lodging,USA,1,0
+MER-00000230,Entertainment & Streaming,USA,1,0
+MER-00000231,Restaurant & Dining,Canada,0,0
+MER-00000232,Online Retail,Canada,0,0
+MER-00000233,Auto & Transportation,China,0,1
+MER-00000234,Hotel & Lodging,India,0,0
+MER-00000235,Electronics & Technology,France,0,0
+MER-00000236,Restaurant & Dining,USA,1,0
+MER-00000237,Restaurant & Dining,UK,0,0
+MER-00000238,Gas Station,USA,1,0
+MER-00000239,Gas Station,USA,1,0
+MER-00000240,Online Retail,Brazil,0,0
+MER-00000241,Restaurant & Dining,USA,1,0
+MER-00000242,Restaurant & Dining,Italy,0,0
+MER-00000243,Hotel & Lodging,USA,1,0
+MER-00000244,Entertainment & Streaming,USA,1,0
+MER-00000245,Utilities & Telecom,UK,0,0
+MER-00000246,Grocery & Supermarket,USA,1,0
+MER-00000247,Online Retail,Australia,0,0
+MER-00000248,Online Retail,South Africa,0,0
+MER-00000249,Restaurant & Dining,Canada,0,0
+MER-00000250,Grocery & Supermarket,USA,1,0
+MER-00000251,Gas Station,Netherlands,0,0
+MER-00000252,Restaurant & Dining,USA,1,0
+MER-00000253,Travel & Airlines,USA,1,0
+MER-00000254,Grocery & Supermarket,USA,1,0
+MER-00000255,Travel & Airlines,India,0,0
+MER-00000256,Auto & Transportation,USA,1,0
+MER-00000257,Electronics & Technology,USA,1,0
+MER-00000258,Healthcare & Pharmacy,USA,1,0
+MER-00000259,Travel & Airlines,Germany,0,0
+MER-00000260,Online Retail,USA,1,0
+MER-00000261,Restaurant & Dining,UK,0,0
+MER-00000262,Hotel & Lodging,Russia,0,1
+MER-00000263,Online Retail,Canada,0,0
+MER-00000264,Electronics & Technology,USA,1,0
+MER-00000265,Restaurant & Dining,France,0,0
+MER-00000266,Restaurant & Dining,Italy,0,0
+MER-00000267,Electronics & Technology,Germany,0,0
+MER-00000268,Travel & Airlines,USA,1,0
+MER-00000269,Electronics & Technology,USA,1,0
+MER-00000270,Electronics & Technology,USA,1,0
+MER-00000271,Hotel & Lodging,UK,0,0
+MER-00000272,Travel & Airlines,Germany,0,0
+MER-00000273,Financial Services,UK,0,0
+MER-00000274,Clothing & Apparel,India,0,0
+MER-00000275,Healthcare & Pharmacy,South Africa,0,0
+MER-00000276,Hotel & Lodging,UK,0,0
+MER-00000277,Gas Station,USA,1,0
+MER-00000278,Grocery & Supermarket,USA,1,0
+MER-00000279,Electronics & Technology,Canada,0,0
+MER-00000280,Gas Station,USA,1,0
+MER-00000281,Travel & Airlines,USA,1,0
+MER-00000282,Hotel & Lodging,Spain,0,0
+MER-00000283,Healthcare & Pharmacy,USA,1,0
+MER-00000284,Travel & Airlines,USA,1,0
+MER-00000285,Electronics & Technology,South Korea,0,0
+MER-00000286,Online Retail,France,0,0
+MER-00000287,Grocery & Supermarket,Spain,0,0
+MER-00000288,Clothing & Apparel,Canada,0,0
+MER-00000289,Grocery & Supermarket,Canada,0,0
+MER-00000290,Travel & Airlines,UK,0,0
+MER-00000291,Grocery & Supermarket,USA,1,0
+MER-00000292,Hotel & Lodging,Romania,0,1
+MER-00000293,Restaurant & Dining,India,0,0
+MER-00000294,Healthcare & Pharmacy,USA,1,0
+MER-00000295,Online Retail,Australia,0,0
+MER-00000296,Auto & Transportation,USA,1,0
+MER-00000297,Restaurant & Dining,Spain,0,0
+MER-00000298,Restaurant & Dining,Australia,0,0
+MER-00000299,Online Retail,Germany,0,0
+MER-00000300,Grocery & Supermarket,Australia,0,0
+MER-00000301,Clothing & Apparel,Italy,0,0
+MER-00000302,Grocery & Supermarket,Canada,0,0
+MER-00000303,Gas Station,USA,1,0
+MER-00000304,Grocery & Supermarket,Canada,0,0
+MER-00000305,Grocery & Supermarket,Australia,0,0
+MER-00000306,Online Retail,USA,1,0
+MER-00000307,Gas Station,Russia,0,1
+MER-00000308,Clothing & Apparel,UK,0,0
+MER-00000309,Auto & Transportation,USA,1,0
+MER-00000310,Gas Station,China,0,1
+MER-00000311,Gas Station,UK,0,0
+MER-00000312,Restaurant & Dining,USA,1,0
+MER-00000313,Travel & Airlines,USA,1,0
+MER-00000314,Online Retail,USA,1,0
+MER-00000315,Online Retail,Mexico,0,0
+MER-00000316,Restaurant & Dining,USA,1,0
+MER-00000317,Clothing & Apparel,UK,0,0
+MER-00000318,Online Retail,USA,1,0
+MER-00000319,Grocery & Supermarket,UK,0,0
+MER-00000320,Electronics & Technology,UK,0,0
+MER-00000321,Restaurant & Dining,USA,1,0
+MER-00000322,Electronics & Technology,USA,1,0
+MER-00000323,Entertainment & Streaming,Australia,0,0
+MER-00000324,Grocery & Supermarket,USA,1,0
+MER-00000325,Restaurant & Dining,Italy,0,0
+MER-00000326,Healthcare & Pharmacy,USA,1,0
+MER-00000327,Entertainment & Streaming,UAE,0,0
+MER-00000328,Online Retail,Japan,0,0
+MER-00000329,Hotel & Lodging,China,0,1
+MER-00000330,Grocery & Supermarket,Canada,0,0
+MER-00000331,Grocery & Supermarket,USA,1,0
+MER-00000332,Gas Station,Canada,0,0
+MER-00000333,Travel & Airlines,USA,1,0
+MER-00000334,Travel & Airlines,USA,1,0
+MER-00000335,Grocery & Supermarket,UK,0,0
+MER-00000336,Home Improvement,Australia,0,0
+MER-00000337,Grocery & Supermarket,Germany,0,0
+MER-00000338,Clothing & Apparel,Italy,0,0
+MER-00000339,Auto & Transportation,China,0,1
+MER-00000340,Online Retail,Spain,0,0
+MER-00000341,Electronics & Technology,Canada,0,0
+MER-00000342,Travel & Airlines,Germany,0,0
+MER-00000343,Grocery & Supermarket,Canada,0,0
+MER-00000344,Gas Station,USA,1,0
+MER-00000345,Travel & Airlines,USA,1,0
+MER-00000346,Restaurant & Dining,Germany,0,0
+MER-00000347,Entertainment & Streaming,UAE,0,0
+MER-00000348,Restaurant & Dining,USA,1,0
+MER-00000349,Grocery & Supermarket,Italy,0,0
+MER-00000350,Electronics & Technology,UK,0,0
+MER-00000351,Hotel & Lodging,Germany,0,0
+MER-00000352,Travel & Airlines,UK,0,0
+MER-00000353,Online Retail,USA,1,0
+MER-00000354,Online Retail,China,0,1
+MER-00000355,Grocery & Supermarket,USA,1,0
+MER-00000356,Entertainment & Streaming,USA,1,0
+MER-00000357,Grocery & Supermarket,USA,1,0
+MER-00000358,Electronics & Technology,Germany,0,0
+MER-00000359,Online Retail,UK,0,0
+MER-00000360,Grocery & Supermarket,USA,1,0
+MER-00000361,Home Improvement,South Africa,0,0
+MER-00000362,Clothing & Apparel,Canada,0,0
+MER-00000363,Grocery & Supermarket,Nigeria,0,1
+MER-00000364,Grocery & Supermarket,Germany,0,0
+MER-00000365,Restaurant & Dining,USA,1,0
+MER-00000366,Online Retail,Australia,0,0
+MER-00000367,Travel & Airlines,USA,1,0
+MER-00000368,Healthcare & Pharmacy,Canada,0,0
+MER-00000369,Financial Services,Germany,0,0
+MER-00000370,Travel & Airlines,Mexico,0,0
+MER-00000371,Hotel & Lodging,USA,1,0
+MER-00000372,Auto & Transportation,Canada,0,0
+MER-00000373,Online Retail,USA,1,0
+MER-00000374,Auto & Transportation,USA,1,0
+MER-00000375,Restaurant & Dining,UK,0,0
+MER-00000376,Entertainment & Streaming,Spain,0,0
+MER-00000377,Entertainment & Streaming,USA,1,0
+MER-00000378,Clothing & Apparel,USA,1,0
+MER-00000379,Gas Station,UK,0,0
+MER-00000380,Travel & Airlines,USA,1,0
+MER-00000381,Grocery & Supermarket,UK,0,0
+MER-00000382,Clothing & Apparel,USA,1,0
+MER-00000383,Restaurant & Dining,Netherlands,0,0
+MER-00000384,Clothing & Apparel,USA,1,0
+MER-00000385,Travel & Airlines,USA,1,0
+MER-00000386,Healthcare & Pharmacy,USA,1,0
+MER-00000387,Gas Station,Germany,0,0
+MER-00000388,Travel & Airlines,USA,1,0
+MER-00000389,Electronics & Technology,USA,1,0
+MER-00000390,Healthcare & Pharmacy,USA,1,0
+MER-00000391,Healthcare & Pharmacy,UAE,0,0
+MER-00000392,Healthcare & Pharmacy,Netherlands,0,0
+MER-00000393,Grocery & Supermarket,USA,1,0
+MER-00000394,Grocery & Supermarket,Germany,0,0
+MER-00000395,Clothing & Apparel,Netherlands,0,0
+MER-00000396,Hotel & Lodging,Australia,0,0
+MER-00000397,Electronics & Technology,Australia,0,0
+MER-00000398,Electronics & Technology,South Korea,0,0
+MER-00000399,Clothing & Apparel,Spain,0,0
+MER-00000400,Clothing & Apparel,USA,1,0
+MER-00000401,Gas Station,USA,1,0
+MER-00000402,Hotel & Lodging,Germany,0,0
+MER-00000403,Travel & Airlines,UAE,0,0
+MER-00000404,Entertainment & Streaming,UK,0,0
+MER-00000405,Home Improvement,China,0,1
+MER-00000406,Clothing & Apparel,USA,1,0
+MER-00000407,Gas Station,USA,1,0
+MER-00000408,Healthcare & Pharmacy,USA,1,0
+MER-00000409,Gas Station,Australia,0,0
+MER-00000410,Hotel & Lodging,Spain,0,0
+MER-00000411,Gas Station,USA,1,0
+MER-00000412,Grocery & Supermarket,Germany,0,0
+MER-00000413,Grocery & Supermarket,Australia,0,0
+MER-00000414,Online Retail,South Korea,0,0
+MER-00000415,Restaurant & Dining,USA,1,0
+MER-00000416,Home Improvement,Germany,0,0
+MER-00000417,Gas Station,Australia,0,0
+MER-00000418,Clothing & Apparel,USA,1,0
+MER-00000419,Healthcare & Pharmacy,USA,1,0
+MER-00000420,Online Retail,USA,1,0
+MER-00000421,Gas Station,Italy,0,0
+MER-00000422,Grocery & Supermarket,USA,1,0
+MER-00000423,Online Retail,USA,1,0
+MER-00000424,Online Retail,France,0,0
+MER-00000425,Gas Station,Australia,0,0
+MER-00000426,Entertainment & Streaming,USA,1,0
+MER-00000427,Healthcare & Pharmacy,Italy,0,0
+MER-00000428,Restaurant & Dining,Germany,0,0
+MER-00000429,Auto & Transportation,USA,1,0
+MER-00000430,Electronics & Technology,Brazil,0,0
+MER-00000431,Travel & Airlines,Germany,0,0
+MER-00000432,Electronics & Technology,France,0,0
+MER-00000433,Electronics & Technology,Japan,0,0
+MER-00000434,Online Retail,USA,1,0
+MER-00000435,Auto & Transportation,Italy,0,0
+MER-00000436,Healthcare & Pharmacy,Nigeria,0,1
+MER-00000437,Grocery & Supermarket,USA,1,0
+MER-00000438,Online Retail,France,0,0
+MER-00000439,Electronics & Technology,UK,0,0
+MER-00000440,Online Retail,France,0,0
+MER-00000441,Home Improvement,Germany,0,0
+MER-00000442,Electronics & Technology,UK,0,0
+MER-00000443,Travel & Airlines,UK,0,0
+MER-00000444,Restaurant & Dining,USA,1,0
+MER-00000445,Gas Station,China,0,1
+MER-00000446,Auto & Transportation,USA,1,0
+MER-00000447,Restaurant & Dining,UK,0,0
+MER-00000448,Restaurant & Dining,Canada,0,0
+MER-00000449,Online Retail,USA,1,0
+MER-00000450,Travel & Airlines,USA,1,0
+MER-00000451,Utilities & Telecom,USA,1,0
+MER-00000452,Grocery & Supermarket,USA,1,0
+MER-00000453,Clothing & Apparel,Australia,0,0
+MER-00000454,Grocery & Supermarket,USA,1,0
+MER-00000455,Online Retail,South Africa,0,0
+MER-00000456,Clothing & Apparel,Germany,0,0
+MER-00000457,Electronics & Technology,Brazil,0,0
+MER-00000458,Utilities & Telecom,Australia,0,0
+MER-00000459,Healthcare & Pharmacy,USA,1,0
+MER-00000460,Entertainment & Streaming,Germany,0,0
+MER-00000461,Auto & Transportation,UAE,0,0
+MER-00000462,Online Retail,USA,1,0
+MER-00000463,Online Retail,South Korea,0,0
+MER-00000464,Healthcare & Pharmacy,Russia,0,1
+MER-00000465,Clothing & Apparel,USA,1,0
+MER-00000466,Restaurant & Dining,UK,0,0
+MER-00000467,Electronics & Technology,USA,1,0
+MER-00000468,Electronics & Technology,USA,1,0
+MER-00000469,Hotel & Lodging,USA,1,0
+MER-00000470,Gas Station,France,0,0
+MER-00000471,Electronics & Technology,USA,1,0
+MER-00000472,Home Improvement,USA,1,0
+MER-00000473,Restaurant & Dining,USA,1,0
+MER-00000474,Gas Station,USA,1,0
+MER-00000475,Home Improvement,Spain,0,0
+MER-00000476,Grocery & Supermarket,Canada,0,0
+MER-00000477,Home Improvement,USA,1,0
+MER-00000478,Online Retail,Romania,0,1
+MER-00000479,Healthcare & Pharmacy,USA,1,0
+MER-00000480,Restaurant & Dining,India,0,0
+MER-00000481,Restaurant & Dining,Canada,0,0
+MER-00000482,Grocery & Supermarket,Australia,0,0
+MER-00000483,Hotel & Lodging,Russia,0,1
+MER-00000484,Entertainment & Streaming,India,0,0
+MER-00000485,Grocery & Supermarket,UK,0,0
+MER-00000486,Electronics & Technology,USA,1,0
+MER-00000487,Gas Station,Japan,0,0
+MER-00000488,Restaurant & Dining,USA,1,0
+MER-00000489,Grocery & Supermarket,USA,1,0
+MER-00000490,Electronics & Technology,France,0,0
+MER-00000491,Gas Station,Australia,0,0
+MER-00000492,Restaurant & Dining,Canada,0,0
+MER-00000493,Grocery & Supermarket,Spain,0,0
+MER-00000494,Auto & Transportation,USA,1,0
+MER-00000495,Healthcare & Pharmacy,Netherlands,0,0
+MER-00000496,Healthcare & Pharmacy,Canada,0,0
+MER-00000497,Auto & Transportation,USA,1,0
+MER-00000498,Online Retail,USA,1,0
+MER-00000499,Travel & Airlines,Canada,0,0
+MER-00000500,Gas Station,Australia,0,0
+MER-00000501,Travel & Airlines,Spain,0,0
+MER-00000502,Healthcare & Pharmacy,UK,0,0
+MER-00000503,Gas Station,USA,1,0
+MER-00000504,Grocery & Supermarket,UK,0,0
+MER-00000505,Restaurant & Dining,UK,0,0
+MER-00000506,Grocery & Supermarket,USA,1,0
+MER-00000507,Electronics & Technology,Canada,0,0
+MER-00000508,Clothing & Apparel,Canada,0,0
+MER-00000509,Restaurant & Dining,France,0,0
+MER-00000510,Restaurant & Dining,USA,1,0
+MER-00000511,Healthcare & Pharmacy,USA,1,0
+MER-00000512,Electronics & Technology,Canada,0,0
+MER-00000513,Healthcare & Pharmacy,Italy,0,0
+MER-00000514,Hotel & Lodging,USA,1,0
+MER-00000515,Restaurant & Dining,USA,1,0
+MER-00000516,Healthcare & Pharmacy,UK,0,0
+MER-00000517,Healthcare & Pharmacy,UK,0,0
+MER-00000518,Gas Station,Germany,0,0
+MER-00000519,Grocery & Supermarket,UK,0,0
+MER-00000520,Healthcare & Pharmacy,UK,0,0
+MER-00000521,Restaurant & Dining,USA,1,0
+MER-00000522,Grocery & Supermarket,USA,1,0
+MER-00000523,Grocery & Supermarket,Netherlands,0,0
+MER-00000524,Gas Station,USA,1,0
+MER-00000525,Grocery & Supermarket,USA,1,0
+MER-00000526,Entertainment & Streaming,India,0,0
+MER-00000527,Auto & Transportation,USA,1,0
+MER-00000528,Grocery & Supermarket,Germany,0,0
+MER-00000529,Healthcare & Pharmacy,USA,1,0
+MER-00000530,Travel & Airlines,USA,1,0
+MER-00000531,Entertainment & Streaming,USA,1,0
+MER-00000532,Gas Station,UAE,0,0
+MER-00000533,Grocery & Supermarket,Spain,0,0
+MER-00000534,Electronics & Technology,USA,1,0
+MER-00000535,Electronics & Technology,China,0,1
+MER-00000536,Home Improvement,Romania,0,1
+MER-00000537,Gas Station,USA,1,0
+MER-00000538,Travel & Airlines,Canada,0,0
+MER-00000539,Online Retail,USA,1,0
+MER-00000540,Clothing & Apparel,Netherlands,0,0
+MER-00000541,Travel & Airlines,USA,1,0
+MER-00000542,Gas Station,USA,1,0
+MER-00000543,Restaurant & Dining,South Africa,0,0
+MER-00000544,Hotel & Lodging,Canada,0,0
+MER-00000545,Travel & Airlines,USA,1,0
+MER-00000546,Entertainment & Streaming,UK,0,0
+MER-00000547,Utilities & Telecom,Italy,0,0
+MER-00000548,Online Retail,USA,1,0
+MER-00000549,Online Retail,UK,0,0
+MER-00000550,Travel & Airlines,Italy,0,0
+MER-00000551,Healthcare & Pharmacy,USA,1,0
+MER-00000552,Restaurant & Dining,Spain,0,0
+MER-00000553,Hotel & Lodging,Germany,0,0
+MER-00000554,Restaurant & Dining,USA,1,0
+MER-00000555,Online Retail,Nigeria,0,1
+MER-00000556,Travel & Airlines,Canada,0,0
+MER-00000557,Online Retail,Germany,0,0
+MER-00000558,Hotel & Lodging,USA,1,0
+MER-00000559,Restaurant & Dining,USA,1,0
+MER-00000560,Education,USA,1,0
+MER-00000561,Healthcare & Pharmacy,USA,1,0
+MER-00000562,Gas Station,USA,1,0
+MER-00000563,Electronics & Technology,Canada,0,0
+MER-00000564,Online Retail,Brazil,0,0
+MER-00000565,Restaurant & Dining,South Africa,0,0
+MER-00000566,Electronics & Technology,India,0,0
+MER-00000567,Travel & Airlines,USA,1,0
+MER-00000568,Grocery & Supermarket,Netherlands,0,0
+MER-00000569,Healthcare & Pharmacy,Netherlands,0,0
+MER-00000570,Gas Station,Japan,0,0
+MER-00000571,Healthcare & Pharmacy,Mexico,0,0
+MER-00000572,Travel & Airlines,USA,1,0
+MER-00000573,Restaurant & Dining,Mexico,0,0
+MER-00000574,Clothing & Apparel,USA,1,0
+MER-00000575,Gas Station,UK,0,0
+MER-00000576,Restaurant & Dining,Australia,0,0
+MER-00000577,Restaurant & Dining,Canada,0,0
+MER-00000578,Travel & Airlines,USA,1,0
+MER-00000579,Online Retail,Netherlands,0,0
+MER-00000580,Restaurant & Dining,UK,0,0
+MER-00000581,Entertainment & Streaming,Italy,0,0
+MER-00000582,Education,USA,1,0
+MER-00000583,Online Retail,USA,1,0
+MER-00000584,Healthcare & Pharmacy,Germany,0,0
+MER-00000585,Entertainment & Streaming,Canada,0,0
+MER-00000586,Healthcare & Pharmacy,USA,1,0
+MER-00000587,Electronics & Technology,Mexico,0,0
+MER-00000588,Entertainment & Streaming,USA,1,0
+MER-00000589,Auto & Transportation,USA,1,0
+MER-00000590,Home Improvement,Spain,0,0
+MER-00000591,Hotel & Lodging,USA,1,0
+MER-00000592,Online Retail,USA,1,0
+MER-00000593,Education,UAE,0,0
+MER-00000594,Online Retail,USA,1,0
+MER-00000595,Restaurant & Dining,USA,1,0
+MER-00000596,Grocery & Supermarket,China,0,1
+MER-00000597,Auto & Transportation,Canada,0,0
+MER-00000598,Clothing & Apparel,USA,1,0
+MER-00000599,Gas Station,USA,1,0
+MER-00000600,Online Retail,USA,1,0
+MER-00000601,Gas Station,China,0,1
+MER-00000602,Education,UK,0,0
+MER-00000603,Grocery & Supermarket,UK,0,0
+MER-00000604,Grocery & Supermarket,USA,1,0
+MER-00000605,Entertainment & Streaming,USA,1,0
+MER-00000606,Gas Station,USA,1,0
+MER-00000607,Grocery & Supermarket,USA,1,0
+MER-00000608,Hotel & Lodging,Brazil,0,0
+MER-00000609,Online Retail,USA,1,0
+MER-00000610,Online Retail,USA,1,0
+MER-00000611,Grocery & Supermarket,Germany,0,0
+MER-00000612,Grocery & Supermarket,UK,0,0
+MER-00000613,Clothing & Apparel,Netherlands,0,0
+MER-00000614,Auto & Transportation,USA,1,0
+MER-00000615,Restaurant & Dining,USA,1,0
+MER-00000616,Electronics & Technology,USA,1,0
+MER-00000617,Clothing & Apparel,UK,0,0
+MER-00000618,Electronics & Technology,UAE,0,0
+MER-00000619,Home Improvement,USA,1,0
+MER-00000620,Utilities & Telecom,Brazil,0,0
+MER-00000621,Restaurant & Dining,USA,1,0
+MER-00000622,Grocery & Supermarket,France,0,0
+MER-00000623,Online Retail,Spain,0,0
+MER-00000624,Entertainment & Streaming,USA,1,0
+MER-00000625,Restaurant & Dining,USA,1,0
+MER-00000626,Travel & Airlines,Canada,0,0
+MER-00000627,Restaurant & Dining,France,0,0
+MER-00000628,Online Retail,China,0,1
+MER-00000629,Online Retail,Germany,0,0
+MER-00000630,Clothing & Apparel,USA,1,0
+MER-00000631,Electronics & Technology,China,0,1
+MER-00000632,Auto & Transportation,UK,0,0
+MER-00000633,Restaurant & Dining,USA,1,0
+MER-00000634,Online Retail,South Africa,0,0
+MER-00000635,Healthcare & Pharmacy,UK,0,0
+MER-00000636,Travel & Airlines,USA,1,0
+MER-00000637,Online Retail,Netherlands,0,0
+MER-00000638,Gas Station,South Africa,0,0
+MER-00000639,Hotel & Lodging,USA,1,0
+MER-00000640,Auto & Transportation,USA,1,0
+MER-00000641,Entertainment & Streaming,Germany,0,0
+MER-00000642,Online Retail,Canada,0,0
+MER-00000643,Hotel & Lodging,Italy,0,0
+MER-00000644,Gas Station,Nigeria,0,1
+MER-00000645,Healthcare & Pharmacy,USA,1,0
+MER-00000646,Healthcare & Pharmacy,USA,1,0
+MER-00000647,Restaurant & Dining,USA,1,0
+MER-00000648,Financial Services,USA,1,0
+MER-00000649,Gas Station,USA,1,0
+MER-00000650,Online Retail,France,0,0
+MER-00000651,Online Retail,Netherlands,0,0
+MER-00000652,Auto & Transportation,France,0,0
+MER-00000653,Restaurant & Dining,Germany,0,0
+MER-00000654,Hotel & Lodging,Spain,0,0
+MER-00000655,Restaurant & Dining,UK,0,0
+MER-00000656,Grocery & Supermarket,USA,1,0
+MER-00000657,Online Retail,USA,1,0
+MER-00000658,Electronics & Technology,USA,1,0
+MER-00000659,Online Retail,USA,1,0
+MER-00000660,Hotel & Lodging,Australia,0,0
+MER-00000661,Entertainment & Streaming,Canada,0,0
+MER-00000662,Travel & Airlines,Canada,0,0
+MER-00000663,Restaurant & Dining,USA,1,0
+MER-00000664,Utilities & Telecom,Germany,0,0
+MER-00000665,Restaurant & Dining,Germany,0,0
+MER-00000666,Gas Station,USA,1,0
+MER-00000667,Electronics & Technology,USA,1,0
+MER-00000668,Grocery & Supermarket,USA,1,0
+MER-00000669,Online Retail,Australia,0,0
+MER-00000670,Online Retail,Germany,0,0
+MER-00000671,Restaurant & Dining,France,0,0
+MER-00000672,Online Retail,UK,0,0
+MER-00000673,Travel & Airlines,USA,1,0
+MER-00000674,Online Retail,USA,1,0
+MER-00000675,Home Improvement,Brazil,0,0
+MER-00000676,Education,USA,1,0
+MER-00000677,Grocery & Supermarket,USA,1,0
+MER-00000678,Clothing & Apparel,USA,1,0
+MER-00000679,Travel & Airlines,Canada,0,0
+MER-00000680,Online Retail,South Korea,0,0
+MER-00000681,Entertainment & Streaming,USA,1,0
+MER-00000682,Entertainment & Streaming,UK,0,0
+MER-00000683,Electronics & Technology,China,0,1
+MER-00000684,Grocery & Supermarket,Germany,0,0
+MER-00000685,Grocery & Supermarket,USA,1,0
+MER-00000686,Healthcare & Pharmacy,China,0,1
+MER-00000687,Healthcare & Pharmacy,USA,1,0
+MER-00000688,Clothing & Apparel,South Africa,0,0
+MER-00000689,Clothing & Apparel,USA,1,0
+MER-00000690,Online Retail,India,0,0
+MER-00000691,Restaurant & Dining,Russia,0,1
+MER-00000692,Online Retail,Australia,0,0
+MER-00000693,Gas Station,Australia,0,0
+MER-00000694,Gas Station,China,0,1
+MER-00000695,Electronics & Technology,USA,1,0
+MER-00000696,Gas Station,Brazil,0,0
+MER-00000697,Gas Station,France,0,0
+MER-00000698,Grocery & Supermarket,USA,1,0
+MER-00000699,Restaurant & Dining,USA,1,0
+MER-00000700,Grocery & Supermarket,Australia,0,0
+MER-00000701,Grocery & Supermarket,UK,0,0
+MER-00000702,Travel & Airlines,Italy,0,0
+MER-00000703,Clothing & Apparel,USA,1,0
+MER-00000704,Auto & Transportation,USA,1,0
+MER-00000705,Restaurant & Dining,Canada,0,0
+MER-00000706,Online Retail,Germany,0,0
+MER-00000707,Gas Station,UK,0,0
+MER-00000708,Travel & Airlines,USA,1,0
+MER-00000709,Healthcare & Pharmacy,USA,1,0
+MER-00000710,Clothing & Apparel,USA,1,0
+MER-00000711,Restaurant & Dining,France,0,0
+MER-00000712,Clothing & Apparel,UK,0,0
+MER-00000713,Healthcare & Pharmacy,UK,0,0
+MER-00000714,Home Improvement,USA,1,0
+MER-00000715,Gas Station,Australia,0,0
+MER-00000716,Restaurant & Dining,India,0,0
+MER-00000717,Grocery & Supermarket,UK,0,0
+MER-00000718,Online Retail,Nigeria,0,1
+MER-00000719,Online Retail,USA,1,0
+MER-00000720,Auto & Transportation,France,0,0
+MER-00000721,Electronics & Technology,Russia,0,1
+MER-00000722,Auto & Transportation,South Africa,0,0
+MER-00000723,Electronics & Technology,USA,1,0
+MER-00000724,Restaurant & Dining,Canada,0,0
+MER-00000725,Hotel & Lodging,USA,1,0
+MER-00000726,Healthcare & Pharmacy,USA,1,0
+MER-00000727,Entertainment & Streaming,Germany,0,0
+MER-00000728,Healthcare & Pharmacy,South Korea,0,0
+MER-00000729,Gas Station,Mexico,0,0
+MER-00000730,Online Retail,USA,1,0
+MER-00000731,Grocery & Supermarket,USA,1,0
+MER-00000732,Restaurant & Dining,Canada,0,0
+MER-00000733,Electronics & Technology,USA,1,0
+MER-00000734,Online Retail,France,0,0
+MER-00000735,Grocery & Supermarket,USA,1,0
+MER-00000736,Education,USA,1,0
+MER-00000737,Gas Station,USA,1,0
+MER-00000738,Restaurant & Dining,USA,1,0
+MER-00000739,Grocery & Supermarket,Australia,0,0
+MER-00000740,Clothing & Apparel,France,0,0
+MER-00000741,Restaurant & Dining,USA,1,0
+MER-00000742,Restaurant & Dining,USA,1,0
+MER-00000743,Electronics & Technology,France,0,0
+MER-00000744,Hotel & Lodging,USA,1,0
+MER-00000745,Home Improvement,Canada,0,0
+MER-00000746,Entertainment & Streaming,UK,0,0
+MER-00000747,Gas Station,Canada,0,0
+MER-00000748,Restaurant & Dining,Nigeria,0,1
+MER-00000749,Online Retail,Canada,0,0
+MER-00000750,Travel & Airlines,Nigeria,0,1
+MER-00000751,Online Retail,USA,1,0
+MER-00000752,Travel & Airlines,Brazil,0,0
+MER-00000753,Utilities & Telecom,USA,1,0
+MER-00000754,Online Retail,USA,1,0
+MER-00000755,Online Retail,USA,1,0
+MER-00000756,Electronics & Technology,USA,1,0
+MER-00000757,Clothing & Apparel,Canada,0,0
+MER-00000758,Restaurant & Dining,France,0,0
+MER-00000759,Clothing & Apparel,USA,1,0
+MER-00000760,Clothing & Apparel,South Africa,0,0
+MER-00000761,Restaurant & Dining,Germany,0,0
+MER-00000762,Restaurant & Dining,USA,1,0
+MER-00000763,Healthcare & Pharmacy,Germany,0,0
+MER-00000764,Entertainment & Streaming,Australia,0,0
+MER-00000765,Entertainment & Streaming,USA,1,0
+MER-00000766,Grocery & Supermarket,Australia,0,0
+MER-00000767,Healthcare & Pharmacy,USA,1,0
+MER-00000768,Auto & Transportation,UK,0,0
+MER-00000769,Restaurant & Dining,USA,1,0
+MER-00000770,Gas Station,USA,1,0
+MER-00000771,Hotel & Lodging,Germany,0,0
+MER-00000772,Gas Station,USA,1,0
+MER-00000773,Gas Station,USA,1,0
+MER-00000774,Grocery & Supermarket,USA,1,0
+MER-00000775,Restaurant & Dining,India,0,0
+MER-00000776,Healthcare & Pharmacy,Canada,0,0
+MER-00000777,Gas Station,Italy,0,0
+MER-00000778,Travel & Airlines,Germany,0,0
+MER-00000779,Electronics & Technology,USA,1,0
+MER-00000780,Online Retail,Germany,0,0
+MER-00000781,Clothing & Apparel,USA,1,0
+MER-00000782,Gas Station,France,0,0
+MER-00000783,Financial Services,UK,0,0
+MER-00000784,Gas Station,South Africa,0,0
+MER-00000785,Healthcare & Pharmacy,UK,0,0
+MER-00000786,Travel & Airlines,Netherlands,0,0
+MER-00000787,Restaurant & Dining,USA,1,0
+MER-00000788,Gas Station,USA,1,0
+MER-00000789,Grocery & Supermarket,USA,1,0
+MER-00000790,Electronics & Technology,Mexico,0,0
+MER-00000791,Gas Station,USA,1,0
+MER-00000792,Healthcare & Pharmacy,Nigeria,0,1
+MER-00000793,Gas Station,Spain,0,0
+MER-00000794,Travel & Airlines,USA,1,0
+MER-00000795,Grocery & Supermarket,Australia,0,0
+MER-00000796,Online Retail,UK,0,0
+MER-00000797,Healthcare & Pharmacy,USA,1,0
+MER-00000798,Electronics & Technology,Mexico,0,0
+MER-00000799,Auto & Transportation,USA,1,0
+MER-00000800,Clothing & Apparel,USA,1,0
+MER-00000801,Gas Station,USA,1,0
+MER-00000802,Gas Station,France,0,0
+MER-00000803,Restaurant & Dining,USA,1,0
+MER-00000804,Financial Services,Spain,0,0
+MER-00000805,Education,USA,1,0
+MER-00000806,Education,France,0,0
+MER-00000807,Healthcare & Pharmacy,South Korea,0,0
+MER-00000808,Online Retail,Romania,0,1
+MER-00000809,Electronics & Technology,Spain,0,0
+MER-00000810,Clothing & Apparel,USA,1,0
+MER-00000811,Restaurant & Dining,USA,1,0
+MER-00000812,Restaurant & Dining,France,0,0
+MER-00000813,Education,USA,1,0
+MER-00000814,Hotel & Lodging,Spain,0,0
+MER-00000815,Utilities & Telecom,USA,1,0
+MER-00000816,Healthcare & Pharmacy,Mexico,0,0
+MER-00000817,Utilities & Telecom,USA,1,0
+MER-00000818,Travel & Airlines,Germany,0,0
+MER-00000819,Electronics & Technology,USA,1,0
+MER-00000820,Travel & Airlines,Mexico,0,0
+MER-00000821,Home Improvement,Italy,0,0
+MER-00000822,Restaurant & Dining,Canada,0,0
+MER-00000823,Travel & Airlines,USA,1,0
+MER-00000824,Gas Station,France,0,0
+MER-00000825,Electronics & Technology,Italy,0,0
+MER-00000826,Restaurant & Dining,Brazil,0,0
+MER-00000827,Grocery & Supermarket,Germany,0,0
+MER-00000828,Gas Station,USA,1,0
+MER-00000829,Home Improvement,South Africa,0,0
+MER-00000830,Online Retail,Canada,0,0
+MER-00000831,Grocery & Supermarket,USA,1,0
+MER-00000832,Hotel & Lodging,Romania,0,1
+MER-00000833,Auto & Transportation,China,0,1
+MER-00000834,Entertainment & Streaming,USA,1,0
+MER-00000835,Healthcare & Pharmacy,USA,1,0
+MER-00000836,Hotel & Lodging,USA,1,0
+MER-00000837,Travel & Airlines,Canada,0,0
+MER-00000838,Online Retail,USA,1,0
+MER-00000839,Restaurant & Dining,Japan,0,0
+MER-00000840,Travel & Airlines,USA,1,0
+MER-00000841,Grocery & Supermarket,Nigeria,0,1
+MER-00000842,Grocery & Supermarket,Australia,0,0
+MER-00000843,Hotel & Lodging,South Korea,0,0
+MER-00000844,Restaurant & Dining,USA,1,0
+MER-00000845,Electronics & Technology,USA,1,0
+MER-00000846,Electronics & Technology,Nigeria,0,1
+MER-00000847,Clothing & Apparel,USA,1,0
+MER-00000848,Online Retail,USA,1,0
+MER-00000849,Clothing & Apparel,USA,1,0
+MER-00000850,Healthcare & Pharmacy,UK,0,0
+MER-00000851,Home Improvement,Netherlands,0,0
+MER-00000852,Online Retail,France,0,0
+MER-00000853,Healthcare & Pharmacy,USA,1,0
+MER-00000854,Restaurant & Dining,UK,0,0
+MER-00000855,Electronics & Technology,Italy,0,0
+MER-00000856,Entertainment & Streaming,USA,1,0
+MER-00000857,Healthcare & Pharmacy,USA,1,0
+MER-00000858,Gas Station,USA,1,0
+MER-00000859,Online Retail,UK,0,0
+MER-00000860,Education,Japan,0,0
+MER-00000861,Utilities & Telecom,Japan,0,0
+MER-00000862,Auto & Transportation,Netherlands,0,0
+MER-00000863,Auto & Transportation,USA,1,0
+MER-00000864,Healthcare & Pharmacy,UAE,0,0
+MER-00000865,Healthcare & Pharmacy,Australia,0,0
+MER-00000866,Clothing & Apparel,UAE,0,0
+MER-00000867,Online Retail,Japan,0,0
+MER-00000868,Restaurant & Dining,USA,1,0
+MER-00000869,Clothing & Apparel,USA,1,0
+MER-00000870,Grocery & Supermarket,Germany,0,0
+MER-00000871,Online Retail,Nigeria,0,1
+MER-00000872,Clothing & Apparel,USA,1,0
+MER-00000873,Electronics & Technology,Canada,0,0
+MER-00000874,Online Retail,USA,1,0
+MER-00000875,Online Retail,USA,1,0
+MER-00000876,Online Retail,France,0,0
+MER-00000877,Entertainment & Streaming,USA,1,0
+MER-00000878,Restaurant & Dining,South Africa,0,0
+MER-00000879,Travel & Airlines,USA,1,0
+MER-00000880,Restaurant & Dining,USA,1,0
+MER-00000881,Electronics & Technology,USA,1,0
+MER-00000882,Financial Services,USA,1,0
+MER-00000883,Grocery & Supermarket,USA,1,0
+MER-00000884,Online Retail,USA,1,0
+MER-00000885,Healthcare & Pharmacy,Australia,0,0
+MER-00000886,Restaurant & Dining,USA,1,0
+MER-00000887,Gas Station,Australia,0,0
+MER-00000888,Grocery & Supermarket,USA,1,0
+MER-00000889,Online Retail,Nigeria,0,1
+MER-00000890,Restaurant & Dining,France,0,0
+MER-00000891,Grocery & Supermarket,USA,1,0
+MER-00000892,Travel & Airlines,Germany,0,0
+MER-00000893,Healthcare & Pharmacy,USA,1,0
+MER-00000894,Auto & Transportation,USA,1,0
+MER-00000895,Online Retail,USA,1,0
+MER-00000896,Online Retail,Germany,0,0
+MER-00000897,Gas Station,USA,1,0
+MER-00000898,Entertainment & Streaming,UK,0,0
+MER-00000899,Grocery & Supermarket,Germany,0,0
+MER-00000900,Home Improvement,Italy,0,0
+MER-00000901,Restaurant & Dining,USA,1,0
+MER-00000902,Grocery & Supermarket,South Africa,0,0
+MER-00000903,Hotel & Lodging,Germany,0,0
+MER-00000904,Hotel & Lodging,USA,1,0
+MER-00000905,Healthcare & Pharmacy,USA,1,0
+MER-00000906,Gas Station,Germany,0,0
+MER-00000907,Electronics & Technology,Germany,0,0
+MER-00000908,Grocery & Supermarket,USA,1,0
+MER-00000909,Education,USA,1,0
+MER-00000910,Online Retail,USA,1,0
+MER-00000911,Gas Station,Brazil,0,0
+MER-00000912,Hotel & Lodging,USA,1,0
+MER-00000913,Online Retail,UK,0,0
+MER-00000914,Grocery & Supermarket,Germany,0,0
+MER-00000915,Gas Station,USA,1,0
+MER-00000916,Entertainment & Streaming,France,0,0
+MER-00000917,Electronics & Technology,UK,0,0
+MER-00000918,Online Retail,France,0,0
+MER-00000919,Travel & Airlines,Australia,0,0
+MER-00000920,Online Retail,USA,1,0
+MER-00000921,Gas Station,USA,1,0
+MER-00000922,Online Retail,USA,1,0
+MER-00000923,Online Retail,Canada,0,0
+MER-00000924,Entertainment & Streaming,Canada,0,0
+MER-00000925,Grocery & Supermarket,Netherlands,0,0
+MER-00000926,Restaurant & Dining,USA,1,0
+MER-00000927,Hotel & Lodging,USA,1,0
+MER-00000928,Gas Station,Germany,0,0
+MER-00000929,Online Retail,Germany,0,0
+MER-00000930,Travel & Airlines,Italy,0,0
+MER-00000931,Gas Station,USA,1,0
+MER-00000932,Restaurant & Dining,USA,1,0
+MER-00000933,Hotel & Lodging,China,0,1
+MER-00000934,Electronics & Technology,USA,1,0
+MER-00000935,Online Retail,UK,0,0
+MER-00000936,Grocery & Supermarket,USA,1,0
+MER-00000937,Healthcare & Pharmacy,USA,1,0
+MER-00000938,Online Retail,UAE,0,0
+MER-00000939,Online Retail,USA,1,0
+MER-00000940,Home Improvement,Netherlands,0,0
+MER-00000941,Online Retail,France,0,0
+MER-00000942,Home Improvement,Spain,0,0
+MER-00000943,Restaurant & Dining,USA,1,0
+MER-00000944,Healthcare & Pharmacy,Canada,0,0
+MER-00000945,Online Retail,USA,1,0
+MER-00000946,Auto & Transportation,Germany,0,0
+MER-00000947,Entertainment & Streaming,USA,1,0
+MER-00000948,Restaurant & Dining,USA,1,0
+MER-00000949,Online Retail,UAE,0,0
+MER-00000950,Home Improvement,USA,1,0
+MER-00000951,Healthcare & Pharmacy,USA,1,0
+MER-00000952,Clothing & Apparel,USA,1,0
+MER-00000953,Restaurant & Dining,UK,0,0
+MER-00000954,Electronics & Technology,USA,1,0
+MER-00000955,Grocery & Supermarket,Spain,0,0
+MER-00000956,Clothing & Apparel,USA,1,0
+MER-00000957,Travel & Airlines,USA,1,0
+MER-00000958,Grocery & Supermarket,Canada,0,0
+MER-00000959,Restaurant & Dining,UK,0,0
+MER-00000960,Travel & Airlines,USA,1,0
+MER-00000961,Travel & Airlines,USA,1,0
+MER-00000962,Entertainment & Streaming,France,0,0
+MER-00000963,Travel & Airlines,Nigeria,0,1
+MER-00000964,Electronics & Technology,USA,1,0
+MER-00000965,Electronics & Technology,USA,1,0
+MER-00000966,Hotel & Lodging,Mexico,0,0
+MER-00000967,Gas Station,USA,1,0
+MER-00000968,Healthcare & Pharmacy,USA,1,0
+MER-00000969,Online Retail,Canada,0,0
+MER-00000970,Grocery & Supermarket,USA,1,0
+MER-00000971,Online Retail,USA,1,0
+MER-00000972,Electronics & Technology,USA,1,0
+MER-00000973,Online Retail,Netherlands,0,0
+MER-00000974,Online Retail,USA,1,0
+MER-00000975,Gas Station,France,0,0
+MER-00000976,Travel & Airlines,USA,1,0
+MER-00000977,Restaurant & Dining,USA,1,0
+MER-00000978,Healthcare & Pharmacy,USA,1,0
+MER-00000979,Grocery & Supermarket,USA,1,0
+MER-00000980,Online Retail,Canada,0,0
+MER-00000981,Entertainment & Streaming,Spain,0,0
+MER-00000982,Grocery & Supermarket,Canada,0,0
+MER-00000983,Grocery & Supermarket,USA,1,0
+MER-00000984,Auto & Transportation,USA,1,0
+MER-00000985,Grocery & Supermarket,Spain,0,0
+MER-00000986,Electronics & Technology,USA,1,0
+MER-00000987,Online Retail,USA,1,0
+MER-00000988,Restaurant & Dining,Canada,0,0
+MER-00000989,Entertainment & Streaming,Germany,0,0
+MER-00000990,Clothing & Apparel,France,0,0
+MER-00000991,Online Retail,USA,1,0
+MER-00000992,Grocery & Supermarket,UAE,0,0
+MER-00000993,Clothing & Apparel,India,0,0
+MER-00000994,Home Improvement,Germany,0,0
+MER-00000995,Hotel & Lodging,USA,1,0
+MER-00000996,Restaurant & Dining,Italy,0,0
+MER-00000997,Auto & Transportation,UK,0,0
+MER-00000998,Online Retail,Australia,0,0
+MER-00000999,Home Improvement,USA,1,0
+MER-00001000,Restaurant & Dining,Canada,0,0
+MER-00001001,Home Improvement,USA,1,0
+MER-00001002,Entertainment & Streaming,Canada,0,0
+MER-00001003,Online Retail,USA,1,0
+MER-00001004,Grocery & Supermarket,USA,1,0
+MER-00001005,Online Retail,Brazil,0,0
+MER-00001006,Clothing & Apparel,Italy,0,0
+MER-00001007,Healthcare & Pharmacy,USA,1,0
+MER-00001008,Restaurant & Dining,USA,1,0
+MER-00001009,Hotel & Lodging,USA,1,0
+MER-00001010,Auto & Transportation,Netherlands,0,0
+MER-00001011,Online Retail,USA,1,0
+MER-00001012,Gas Station,USA,1,0
+MER-00001013,Clothing & Apparel,Germany,0,0
+MER-00001014,Travel & Airlines,India,0,0
+MER-00001015,Hotel & Lodging,Mexico,0,0
+MER-00001016,Home Improvement,China,0,1
+MER-00001017,Online Retail,USA,1,0
+MER-00001018,Entertainment & Streaming,Nigeria,0,1
+MER-00001019,Clothing & Apparel,USA,1,0
+MER-00001020,Hotel & Lodging,Spain,0,0
+MER-00001021,Hotel & Lodging,Germany,0,0
+MER-00001022,Travel & Airlines,USA,1,0
+MER-00001023,Grocery & Supermarket,Australia,0,0
+MER-00001024,Restaurant & Dining,USA,1,0
+MER-00001025,Online Retail,USA,1,0
+MER-00001026,Restaurant & Dining,USA,1,0
+MER-00001027,Restaurant & Dining,Netherlands,0,0
+MER-00001028,Clothing & Apparel,USA,1,0
+MER-00001029,Hotel & Lodging,USA,1,0
+MER-00001030,Auto & Transportation,USA,1,0
+MER-00001031,Online Retail,UK,0,0
+MER-00001032,Healthcare & Pharmacy,USA,1,0
+MER-00001033,Hotel & Lodging,Netherlands,0,0
+MER-00001034,Auto & Transportation,USA,1,0
+MER-00001035,Grocery & Supermarket,USA,1,0
+MER-00001036,Restaurant & Dining,USA,1,0
+MER-00001037,Entertainment & Streaming,USA,1,0
+MER-00001038,Electronics & Technology,Italy,0,0
+MER-00001039,Grocery & Supermarket,UK,0,0
+MER-00001040,Travel & Airlines,Germany,0,0
+MER-00001041,Restaurant & Dining,USA,1,0
+MER-00001042,Clothing & Apparel,Italy,0,0
+MER-00001043,Entertainment & Streaming,UK,0,0
+MER-00001044,Travel & Airlines,Japan,0,0
+MER-00001045,Healthcare & Pharmacy,India,0,0
+MER-00001046,Home Improvement,Canada,0,0
+MER-00001047,Grocery & Supermarket,Italy,0,0
+MER-00001048,Healthcare & Pharmacy,USA,1,0
+MER-00001049,Grocery & Supermarket,Italy,0,0
+MER-00001050,Auto & Transportation,USA,1,0
+MER-00001051,Restaurant & Dining,USA,1,0
+MER-00001052,Restaurant & Dining,USA,1,0
+MER-00001053,Grocery & Supermarket,USA,1,0
+MER-00001054,Grocery & Supermarket,USA,1,0
+MER-00001055,Auto & Transportation,UK,0,0
+MER-00001056,Electronics & Technology,Spain,0,0
+MER-00001057,Auto & Transportation,USA,1,0
+MER-00001058,Online Retail,USA,1,0
+MER-00001059,Restaurant & Dining,Spain,0,0
+MER-00001060,Entertainment & Streaming,USA,1,0
+MER-00001061,Healthcare & Pharmacy,Germany,0,0
+MER-00001062,Auto & Transportation,UK,0,0
+MER-00001063,Gas Station,Canada,0,0
+MER-00001064,Hotel & Lodging,Brazil,0,0
+MER-00001065,Hotel & Lodging,Australia,0,0
+MER-00001066,Entertainment & Streaming,USA,1,0
+MER-00001067,Auto & Transportation,Spain,0,0
+MER-00001068,Home Improvement,USA,1,0
+MER-00001069,Entertainment & Streaming,USA,1,0
+MER-00001070,Online Retail,USA,1,0
+MER-00001071,Online Retail,USA,1,0
+MER-00001072,Healthcare & Pharmacy,China,0,1
+MER-00001073,Online Retail,USA,1,0
+MER-00001074,Entertainment & Streaming,USA,1,0
+MER-00001075,Auto & Transportation,France,0,0
+MER-00001076,Hotel & Lodging,France,0,0
+MER-00001077,Healthcare & Pharmacy,Netherlands,0,0
+MER-00001078,Healthcare & Pharmacy,Brazil,0,0
+MER-00001079,Hotel & Lodging,Australia,0,0
+MER-00001080,Travel & Airlines,USA,1,0
+MER-00001081,Electronics & Technology,Germany,0,0
+MER-00001082,Grocery & Supermarket,France,0,0
+MER-00001083,Entertainment & Streaming,Canada,0,0
+MER-00001084,Gas Station,USA,1,0
+MER-00001085,Electronics & Technology,USA,1,0
+MER-00001086,Hotel & Lodging,USA,1,0
+MER-00001087,Online Retail,Romania,0,1
+MER-00001088,Online Retail,Canada,0,0
+MER-00001089,Gas Station,USA,1,0
+MER-00001090,Restaurant & Dining,USA,1,0
+MER-00001091,Gas Station,USA,1,0
+MER-00001092,Restaurant & Dining,USA,1,0
+MER-00001093,Online Retail,Netherlands,0,0
+MER-00001094,Gas Station,France,0,0
+MER-00001095,Grocery & Supermarket,USA,1,0
+MER-00001096,Electronics & Technology,Australia,0,0
+MER-00001097,Electronics & Technology,Canada,0,0
+MER-00001098,Home Improvement,Canada,0,0
+MER-00001099,Gas Station,USA,1,0
+MER-00001100,Grocery & Supermarket,UAE,0,0
+MER-00001101,Gas Station,USA,1,0
+MER-00001102,Grocery & Supermarket,China,0,1
+MER-00001103,Healthcare & Pharmacy,USA,1,0
+MER-00001104,Healthcare & Pharmacy,USA,1,0
+MER-00001105,Restaurant & Dining,Canada,0,0
+MER-00001106,Entertainment & Streaming,USA,1,0
+MER-00001107,Restaurant & Dining,Mexico,0,0
+MER-00001108,Electronics & Technology,Canada,0,0
+MER-00001109,Restaurant & Dining,Germany,0,0
+MER-00001110,Online Retail,Germany,0,0
+MER-00001111,Clothing & Apparel,Canada,0,0
+MER-00001112,Electronics & Technology,Canada,0,0
+MER-00001113,Gas Station,Nigeria,0,1
+MER-00001114,Online Retail,Canada,0,0
+MER-00001115,Restaurant & Dining,UK,0,0
+MER-00001116,Online Retail,USA,1,0
+MER-00001117,Gas Station,UK,0,0
+MER-00001118,Grocery & Supermarket,Canada,0,0
+MER-00001119,Auto & Transportation,USA,1,0
+MER-00001120,Auto & Transportation,Canada,0,0
+MER-00001121,Restaurant & Dining,Italy,0,0
+MER-00001122,Travel & Airlines,Australia,0,0
+MER-00001123,Healthcare & Pharmacy,Mexico,0,0
+MER-00001124,Gas Station,Germany,0,0
+MER-00001125,Electronics & Technology,USA,1,0
+MER-00001126,Restaurant & Dining,Canada,0,0
+MER-00001127,Restaurant & Dining,USA,1,0
+MER-00001128,Grocery & Supermarket,UK,0,0
+MER-00001129,Gas Station,India,0,0
+MER-00001130,Hotel & Lodging,USA,1,0
+MER-00001131,Financial Services,Spain,0,0
+MER-00001132,Grocery & Supermarket,USA,1,0
+MER-00001133,Gas Station,Australia,0,0
+MER-00001134,Online Retail,USA,1,0
+MER-00001135,Hotel & Lodging,USA,1,0
+MER-00001136,Restaurant & Dining,Spain,0,0
+MER-00001137,Grocery & Supermarket,Germany,0,0
+MER-00001138,Clothing & Apparel,Nigeria,0,1
+MER-00001139,Hotel & Lodging,USA,1,0
+MER-00001140,Home Improvement,UK,0,0
+MER-00001141,Hotel & Lodging,France,0,0
+MER-00001142,Online Retail,USA,1,0
+MER-00001143,Online Retail,USA,1,0
+MER-00001144,Hotel & Lodging,Italy,0,0
+MER-00001145,Grocery & Supermarket,UK,0,0
+MER-00001146,Restaurant & Dining,Romania,0,1
+MER-00001147,Clothing & Apparel,USA,1,0
+MER-00001148,Utilities & Telecom,USA,1,0
+MER-00001149,Travel & Airlines,USA,1,0
+MER-00001150,Healthcare & Pharmacy,Nigeria,0,1
+MER-00001151,Electronics & Technology,Netherlands,0,0
+MER-00001152,Auto & Transportation,Japan,0,0
+MER-00001153,Grocery & Supermarket,Russia,0,1
+MER-00001154,Healthcare & Pharmacy,USA,1,0
+MER-00001155,Travel & Airlines,Mexico,0,0
+MER-00001156,Gas Station,Australia,0,0
+MER-00001157,Home Improvement,USA,1,0
+MER-00001158,Healthcare & Pharmacy,UK,0,0
+MER-00001159,Online Retail,Canada,0,0
+MER-00001160,Grocery & Supermarket,USA,1,0
+MER-00001161,Travel & Airlines,USA,1,0
+MER-00001162,Clothing & Apparel,Italy,0,0
+MER-00001163,Clothing & Apparel,USA,1,0
+MER-00001164,Financial Services,USA,1,0
+MER-00001165,Gas Station,Nigeria,0,1
+MER-00001166,Electronics & Technology,Brazil,0,0
+MER-00001167,Electronics & Technology,USA,1,0
+MER-00001168,Electronics & Technology,USA,1,0
+MER-00001169,Online Retail,USA,1,0
+MER-00001170,Travel & Airlines,France,0,0
+MER-00001171,Entertainment & Streaming,USA,1,0
+MER-00001172,Grocery & Supermarket,UK,0,0
+MER-00001173,Hotel & Lodging,USA,1,0
+MER-00001174,Healthcare & Pharmacy,USA,1,0
+MER-00001175,Travel & Airlines,USA,1,0
+MER-00001176,Home Improvement,USA,1,0
+MER-00001177,Clothing & Apparel,USA,1,0
+MER-00001178,Home Improvement,UK,0,0
+MER-00001179,Electronics & Technology,Germany,0,0
+MER-00001180,Healthcare & Pharmacy,USA,1,0
+MER-00001181,Auto & Transportation,USA,1,0
+MER-00001182,Restaurant & Dining,USA,1,0
+MER-00001183,Financial Services,USA,1,0
+MER-00001184,Restaurant & Dining,USA,1,0
+MER-00001185,Gas Station,Spain,0,0
+MER-00001186,Clothing & Apparel,Romania,0,1
+MER-00001187,Clothing & Apparel,Germany,0,0
+MER-00001188,Restaurant & Dining,USA,1,0
+MER-00001189,Online Retail,UK,0,0
+MER-00001190,Gas Station,Brazil,0,0
+MER-00001191,Gas Station,Brazil,0,0
+MER-00001192,Online Retail,Netherlands,0,0
+MER-00001193,Gas Station,Russia,0,1
+MER-00001194,Gas Station,Mexico,0,0
+MER-00001195,Restaurant & Dining,USA,1,0
+MER-00001196,Electronics & Technology,Canada,0,0
+MER-00001197,Clothing & Apparel,UK,0,0
+MER-00001198,Restaurant & Dining,Canada,0,0
+MER-00001199,Home Improvement,Canada,0,0
+MER-00001200,Grocery & Supermarket,Netherlands,0,0
+MER-00001201,Restaurant & Dining,Netherlands,0,0
+MER-00001202,Hotel & Lodging,USA,1,0
+MER-00001203,Home Improvement,UK,0,0
+MER-00001204,Clothing & Apparel,Canada,0,0
+MER-00001205,Electronics & Technology,France,0,0
+MER-00001206,Online Retail,UK,0,0
+MER-00001207,Home Improvement,Spain,0,0
+MER-00001208,Grocery & Supermarket,USA,1,0
+MER-00001209,Grocery & Supermarket,Germany,0,0
+MER-00001210,Healthcare & Pharmacy,Nigeria,0,1
+MER-00001211,Gas Station,USA,1,0
+MER-00001212,Utilities & Telecom,USA,1,0
+MER-00001213,Travel & Airlines,Australia,0,0
+MER-00001214,Gas Station,Australia,0,0
+MER-00001215,Auto & Transportation,UK,0,0
+MER-00001216,Restaurant & Dining,USA,1,0
+MER-00001217,Restaurant & Dining,USA,1,0
+MER-00001218,Grocery & Supermarket,Netherlands,0,0
+MER-00001219,Home Improvement,Australia,0,0
+MER-00001220,Electronics & Technology,USA,1,0
+MER-00001221,Electronics & Technology,USA,1,0
+MER-00001222,Online Retail,USA,1,0
+MER-00001223,Healthcare & Pharmacy,USA,1,0
+MER-00001224,Healthcare & Pharmacy,USA,1,0
+MER-00001225,Education,UK,0,0
+MER-00001226,Travel & Airlines,USA,1,0
+MER-00001227,Restaurant & Dining,UK,0,0
+MER-00001228,Grocery & Supermarket,Canada,0,0
+MER-00001229,Restaurant & Dining,USA,1,0
+MER-00001230,Grocery & Supermarket,USA,1,0
+MER-00001231,Gas Station,Netherlands,0,0
+MER-00001232,Travel & Airlines,USA,1,0
+MER-00001233,Grocery & Supermarket,India,0,0
+MER-00001234,Grocery & Supermarket,USA,1,0
+MER-00001235,Grocery & Supermarket,France,0,0
+MER-00001236,Travel & Airlines,UK,0,0
+MER-00001237,Grocery & Supermarket,Australia,0,0
+MER-00001238,Travel & Airlines,UK,0,0
+MER-00001239,Hotel & Lodging,USA,1,0
+MER-00001240,Gas Station,Netherlands,0,0
+MER-00001241,Home Improvement,India,0,0
+MER-00001242,Financial Services,Australia,0,0
+MER-00001243,Home Improvement,USA,1,0
+MER-00001244,Home Improvement,USA,1,0
+MER-00001245,Grocery & Supermarket,USA,1,0
+MER-00001246,Restaurant & Dining,Spain,0,0
+MER-00001247,Restaurant & Dining,USA,1,0
+MER-00001248,Gas Station,Germany,0,0
+MER-00001249,Hotel & Lodging,Italy,0,0
+MER-00001250,Clothing & Apparel,UK,0,0
+MER-00001251,Clothing & Apparel,Germany,0,0
+MER-00001252,Gas Station,USA,1,0
+MER-00001253,Online Retail,USA,1,0
+MER-00001254,Electronics & Technology,USA,1,0
+MER-00001255,Electronics & Technology,Canada,0,0
+MER-00001256,Clothing & Apparel,Canada,0,0
+MER-00001257,Grocery & Supermarket,USA,1,0
+MER-00001258,Grocery & Supermarket,USA,1,0
+MER-00001259,Entertainment & Streaming,UK,0,0
+MER-00001260,Entertainment & Streaming,USA,1,0
+MER-00001261,Electronics & Technology,France,0,0
+MER-00001262,Auto & Transportation,USA,1,0
+MER-00001263,Financial Services,UAE,0,0
+MER-00001264,Travel & Airlines,Russia,0,1
+MER-00001265,Electronics & Technology,Australia,0,0
+MER-00001266,Online Retail,USA,1,0
+MER-00001267,Clothing & Apparel,Canada,0,0
+MER-00001268,Entertainment & Streaming,UK,0,0
+MER-00001269,Travel & Airlines,Australia,0,0
+MER-00001270,Restaurant & Dining,USA,1,0
+MER-00001271,Clothing & Apparel,UK,0,0
+MER-00001272,Entertainment & Streaming,Australia,0,0
+MER-00001273,Hotel & Lodging,USA,1,0
+MER-00001274,Hotel & Lodging,Spain,0,0
+MER-00001275,Gas Station,France,0,0
+MER-00001276,Travel & Airlines,Canada,0,0
+MER-00001277,Gas Station,USA,1,0
+MER-00001278,Gas Station,Australia,0,0
+MER-00001279,Online Retail,France,0,0
+MER-00001280,Home Improvement,Italy,0,0
+MER-00001281,Travel & Airlines,USA,1,0
+MER-00001282,Healthcare & Pharmacy,USA,1,0
+MER-00001283,Travel & Airlines,USA,1,0
+MER-00001284,Restaurant & Dining,Canada,0,0
+MER-00001285,Gas Station,Australia,0,0
+MER-00001286,Auto & Transportation,Germany,0,0
+MER-00001287,Online Retail,France,0,0
+MER-00001288,Travel & Airlines,USA,1,0
+MER-00001289,Restaurant & Dining,South Africa,0,0
+MER-00001290,Travel & Airlines,USA,1,0
+MER-00001291,Auto & Transportation,USA,1,0
+MER-00001292,Entertainment & Streaming,Spain,0,0
+MER-00001293,Entertainment & Streaming,USA,1,0
+MER-00001294,Clothing & Apparel,USA,1,0
+MER-00001295,Home Improvement,USA,1,0
+MER-00001296,Electronics & Technology,USA,1,0
+MER-00001297,Entertainment & Streaming,Canada,0,0
+MER-00001298,Auto & Transportation,USA,1,0
+MER-00001299,Restaurant & Dining,USA,1,0
+MER-00001300,Healthcare & Pharmacy,Spain,0,0
+MER-00001301,Restaurant & Dining,Australia,0,0
+MER-00001302,Gas Station,France,0,0
+MER-00001303,Gas Station,Russia,0,1
+MER-00001304,Travel & Airlines,USA,1,0
+MER-00001305,Healthcare & Pharmacy,USA,1,0
+MER-00001306,Online Retail,Australia,0,0
+MER-00001307,Restaurant & Dining,USA,1,0
+MER-00001308,Travel & Airlines,Romania,0,1
+MER-00001309,Restaurant & Dining,USA,1,0
+MER-00001310,Gas Station,USA,1,0
+MER-00001311,Gas Station,USA,1,0
+MER-00001312,Travel & Airlines,USA,1,0
+MER-00001313,Online Retail,France,0,0
+MER-00001314,Restaurant & Dining,Spain,0,0
+MER-00001315,Restaurant & Dining,USA,1,0
+MER-00001316,Online Retail,USA,1,0
+MER-00001317,Gas Station,France,0,0
+MER-00001318,Online Retail,UK,0,0
+MER-00001319,Gas Station,UK,0,0
+MER-00001320,Hotel & Lodging,USA,1,0
+MER-00001321,Clothing & Apparel,Brazil,0,0
+MER-00001322,Travel & Airlines,USA,1,0
+MER-00001323,Clothing & Apparel,Canada,0,0
+MER-00001324,Home Improvement,UK,0,0
+MER-00001325,Online Retail,USA,1,0
+MER-00001326,Gas Station,USA,1,0
+MER-00001327,Online Retail,UK,0,0
+MER-00001328,Gas Station,USA,1,0
+MER-00001329,Grocery & Supermarket,USA,1,0
+MER-00001330,Grocery & Supermarket,Mexico,0,0
+MER-00001331,Healthcare & Pharmacy,Spain,0,0
+MER-00001332,Electronics & Technology,USA,1,0
+MER-00001333,Healthcare & Pharmacy,USA,1,0
+MER-00001334,Restaurant & Dining,USA,1,0
+MER-00001335,Gas Station,USA,1,0
+MER-00001336,Online Retail,USA,1,0
+MER-00001337,Restaurant & Dining,USA,1,0
+MER-00001338,Home Improvement,Japan,0,0
+MER-00001339,Clothing & Apparel,Japan,0,0
+MER-00001340,Grocery & Supermarket,USA,1,0
+MER-00001341,Healthcare & Pharmacy,USA,1,0
+MER-00001342,Online Retail,Brazil,0,0
+MER-00001343,Hotel & Lodging,Spain,0,0
+MER-00001344,Online Retail,Spain,0,0
+MER-00001345,Gas Station,Canada,0,0
+MER-00001346,Online Retail,UK,0,0
+MER-00001347,Auto & Transportation,USA,1,0
+MER-00001348,Entertainment & Streaming,China,0,1
+MER-00001349,Grocery & Supermarket,Mexico,0,0
+MER-00001350,Hotel & Lodging,USA,1,0
+MER-00001351,Gas Station,USA,1,0
+MER-00001352,Entertainment & Streaming,UK,0,0
+MER-00001353,Restaurant & Dining,South Korea,0,0
+MER-00001354,Home Improvement,UK,0,0
+MER-00001355,Gas Station,Brazil,0,0
+MER-00001356,Electronics & Technology,Canada,0,0
+MER-00001357,Grocery & Supermarket,UK,0,0
+MER-00001358,Online Retail,Australia,0,0
+MER-00001359,Healthcare & Pharmacy,Romania,0,1
+MER-00001360,Online Retail,Australia,0,0
+MER-00001361,Restaurant & Dining,Nigeria,0,1
+MER-00001362,Restaurant & Dining,USA,1,0
+MER-00001363,Utilities & Telecom,USA,1,0
+MER-00001364,Online Retail,USA,1,0
+MER-00001365,Travel & Airlines,USA,1,0
+MER-00001366,Auto & Transportation,Spain,0,0
+MER-00001367,Gas Station,USA,1,0
+MER-00001368,Travel & Airlines,USA,1,0
+MER-00001369,Clothing & Apparel,India,0,0
+MER-00001370,Hotel & Lodging,Mexico,0,0
+MER-00001371,Restaurant & Dining,USA,1,0
+MER-00001372,Clothing & Apparel,Germany,0,0
+MER-00001373,Electronics & Technology,USA,1,0
+MER-00001374,Restaurant & Dining,USA,1,0
+MER-00001375,Grocery & Supermarket,USA,1,0
+MER-00001376,Healthcare & Pharmacy,Canada,0,0
+MER-00001377,Auto & Transportation,Mexico,0,0
+MER-00001378,Financial Services,Canada,0,0
+MER-00001379,Clothing & Apparel,Netherlands,0,0
+MER-00001380,Online Retail,USA,1,0
+MER-00001381,Hotel & Lodging,USA,1,0
+MER-00001382,Healthcare & Pharmacy,Netherlands,0,0
+MER-00001383,Grocery & Supermarket,USA,1,0
+MER-00001384,Travel & Airlines,USA,1,0
+MER-00001385,Gas Station,Brazil,0,0
+MER-00001386,Clothing & Apparel,USA,1,0
+MER-00001387,Entertainment & Streaming,France,0,0
+MER-00001388,Grocery & Supermarket,USA,1,0
+MER-00001389,Gas Station,USA,1,0
+MER-00001390,Healthcare & Pharmacy,South Africa,0,0
+MER-00001391,Clothing & Apparel,Canada,0,0
+MER-00001392,Hotel & Lodging,Mexico,0,0
+MER-00001393,Clothing & Apparel,UK,0,0
+MER-00001394,Restaurant & Dining,Italy,0,0
+MER-00001395,Gas Station,USA,1,0
+MER-00001396,Auto & Transportation,USA,1,0
+MER-00001397,Grocery & Supermarket,USA,1,0
+MER-00001398,Restaurant & Dining,USA,1,0
+MER-00001399,Online Retail,UK,0,0
+MER-00001400,Travel & Airlines,USA,1,0
+MER-00001401,Restaurant & Dining,Germany,0,0
+MER-00001402,Restaurant & Dining,USA,1,0
+MER-00001403,Restaurant & Dining,USA,1,0
+MER-00001404,Online Retail,Canada,0,0
+MER-00001405,Auto & Transportation,Nigeria,0,1
+MER-00001406,Auto & Transportation,Italy,0,0
+MER-00001407,Travel & Airlines,USA,1,0
+MER-00001408,Gas Station,UAE,0,0
+MER-00001409,Electronics & Technology,USA,1,0
+MER-00001410,Restaurant & Dining,USA,1,0
+MER-00001411,Grocery & Supermarket,USA,1,0
+MER-00001412,Clothing & Apparel,USA,1,0
+MER-00001413,Grocery & Supermarket,Mexico,0,0
+MER-00001414,Grocery & Supermarket,Netherlands,0,0
+MER-00001415,Online Retail,Canada,0,0
+MER-00001416,Gas Station,USA,1,0
+MER-00001417,Entertainment & Streaming,USA,1,0
+MER-00001418,Education,USA,1,0
+MER-00001419,Online Retail,UK,0,0
+MER-00001420,Home Improvement,USA,1,0
+MER-00001421,Healthcare & Pharmacy,Germany,0,0
+MER-00001422,Gas Station,Italy,0,0
+MER-00001423,Clothing & Apparel,USA,1,0
+MER-00001424,Electronics & Technology,Canada,0,0
+MER-00001425,Restaurant & Dining,USA,1,0
+MER-00001426,Travel & Airlines,UK,0,0
+MER-00001427,Gas Station,USA,1,0
+MER-00001428,Grocery & Supermarket,France,0,0
+MER-00001429,Restaurant & Dining,France,0,0
+MER-00001430,Entertainment & Streaming,USA,1,0
+MER-00001431,Grocery & Supermarket,USA,1,0
+MER-00001432,Online Retail,Brazil,0,0
+MER-00001433,Hotel & Lodging,USA,1,0
+MER-00001434,Travel & Airlines,Japan,0,0
+MER-00001435,Entertainment & Streaming,China,0,1
+MER-00001436,Gas Station,Romania,0,1
+MER-00001437,Financial Services,USA,1,0
+MER-00001438,Travel & Airlines,Mexico,0,0
+MER-00001439,Entertainment & Streaming,Canada,0,0
+MER-00001440,Home Improvement,USA,1,0
+MER-00001441,Restaurant & Dining,Canada,0,0
+MER-00001442,Education,Spain,0,0
+MER-00001443,Healthcare & Pharmacy,UK,0,0
+MER-00001444,Restaurant & Dining,Spain,0,0
+MER-00001445,Travel & Airlines,Netherlands,0,0
+MER-00001446,Restaurant & Dining,UK,0,0
+MER-00001447,Entertainment & Streaming,Canada,0,0
+MER-00001448,Electronics & Technology,Australia,0,0
+MER-00001449,Online Retail,USA,1,0
+MER-00001450,Healthcare & Pharmacy,Italy,0,0
+MER-00001451,Gas Station,USA,1,0
+MER-00001452,Restaurant & Dining,France,0,0
+MER-00001453,Healthcare & Pharmacy,USA,1,0
+MER-00001454,Restaurant & Dining,Romania,0,1
+MER-00001455,Healthcare & Pharmacy,South Korea,0,0
+MER-00001456,Gas Station,USA,1,0
+MER-00001457,Healthcare & Pharmacy,Canada,0,0
+MER-00001458,Restaurant & Dining,USA,1,0
+MER-00001459,Online Retail,Romania,0,1
+MER-00001460,Hotel & Lodging,South Africa,0,0
+MER-00001461,Grocery & Supermarket,UK,0,0
+MER-00001462,Hotel & Lodging,USA,1,0
+MER-00001463,Clothing & Apparel,Germany,0,0
+MER-00001464,Auto & Transportation,Spain,0,0
+MER-00001465,Healthcare & Pharmacy,Russia,0,1
+MER-00001466,Entertainment & Streaming,USA,1,0
+MER-00001467,Auto & Transportation,USA,1,0
+MER-00001468,Auto & Transportation,UK,0,0
+MER-00001469,Hotel & Lodging,USA,1,0
+MER-00001470,Grocery & Supermarket,USA,1,0
+MER-00001471,Hotel & Lodging,Brazil,0,0
+MER-00001472,Restaurant & Dining,USA,1,0
+MER-00001473,Auto & Transportation,France,0,0
+MER-00001474,Entertainment & Streaming,Spain,0,0
+MER-00001475,Hotel & Lodging,USA,1,0
+MER-00001476,Restaurant & Dining,USA,1,0
+MER-00001477,Restaurant & Dining,Japan,0,0
+MER-00001478,Restaurant & Dining,Italy,0,0
+MER-00001479,Travel & Airlines,Australia,0,0
+MER-00001480,Online Retail,USA,1,0
+MER-00001481,Travel & Airlines,USA,1,0
+MER-00001482,Gas Station,Romania,0,1
+MER-00001483,Online Retail,USA,1,0
+MER-00001484,Clothing & Apparel,USA,1,0
+MER-00001485,Grocery & Supermarket,Netherlands,0,0
+MER-00001486,Grocery & Supermarket,USA,1,0
+MER-00001487,Hotel & Lodging,USA,1,0
+MER-00001488,Restaurant & Dining,USA,1,0
+MER-00001489,Travel & Airlines,USA,1,0
+MER-00001490,Grocery & Supermarket,Spain,0,0
+MER-00001491,Auto & Transportation,USA,1,0
+MER-00001492,Healthcare & Pharmacy,USA,1,0
+MER-00001493,Restaurant & Dining,UK,0,0
+MER-00001494,Clothing & Apparel,South Africa,0,0
+MER-00001495,Entertainment & Streaming,USA,1,0
+MER-00001496,Gas Station,Italy,0,0
+MER-00001497,Auto & Transportation,South Africa,0,0
+MER-00001498,Grocery & Supermarket,USA,1,0
+MER-00001499,Auto & Transportation,USA,1,0
+MER-00001500,Gas Station,USA,1,0
+MER-00001501,Grocery & Supermarket,Canada,0,0
+MER-00001502,Hotel & Lodging,Romania,0,1
+MER-00001503,Online Retail,Netherlands,0,0
+MER-00001504,Online Retail,Germany,0,0
+MER-00001505,Home Improvement,Nigeria,0,1
+MER-00001506,Grocery & Supermarket,UK,0,0
+MER-00001507,Restaurant & Dining,South Korea,0,0
+MER-00001508,Restaurant & Dining,USA,1,0
+MER-00001509,Gas Station,Italy,0,0
+MER-00001510,Gas Station,USA,1,0
+MER-00001511,Restaurant & Dining,USA,1,0
+MER-00001512,Gas Station,UK,0,0
+MER-00001513,Gas Station,Spain,0,0
+MER-00001514,Hotel & Lodging,USA,1,0
+MER-00001515,Gas Station,Italy,0,0
+MER-00001516,Auto & Transportation,Russia,0,1
+MER-00001517,Restaurant & Dining,USA,1,0
+MER-00001518,Travel & Airlines,USA,1,0
+MER-00001519,Electronics & Technology,Italy,0,0
+MER-00001520,Entertainment & Streaming,USA,1,0
+MER-00001521,Grocery & Supermarket,USA,1,0
+MER-00001522,Online Retail,UK,0,0
+MER-00001523,Electronics & Technology,Germany,0,0
+MER-00001524,Home Improvement,USA,1,0
+MER-00001525,Healthcare & Pharmacy,Canada,0,0
+MER-00001526,Online Retail,USA,1,0
+MER-00001527,Hotel & Lodging,USA,1,0
+MER-00001528,Electronics & Technology,USA,1,0
+MER-00001529,Online Retail,USA,1,0
+MER-00001530,Home Improvement,USA,1,0
+MER-00001531,Restaurant & Dining,Germany,0,0
+MER-00001532,Auto & Transportation,Canada,0,0
+MER-00001533,Entertainment & Streaming,Germany,0,0
+MER-00001534,Clothing & Apparel,USA,1,0
+MER-00001535,Auto & Transportation,China,0,1
+MER-00001536,Grocery & Supermarket,Brazil,0,0
+MER-00001537,Electronics & Technology,USA,1,0
+MER-00001538,Online Retail,USA,1,0
+MER-00001539,Gas Station,USA,1,0
+MER-00001540,Travel & Airlines,USA,1,0
+MER-00001541,Healthcare & Pharmacy,USA,1,0
+MER-00001542,Gas Station,UK,0,0
+MER-00001543,Auto & Transportation,Germany,0,0
+MER-00001544,Clothing & Apparel,UK,0,0
+MER-00001545,Financial Services,USA,1,0
+MER-00001546,Restaurant & Dining,Germany,0,0
+MER-00001547,Online Retail,USA,1,0
+MER-00001548,Clothing & Apparel,USA,1,0
+MER-00001549,Hotel & Lodging,USA,1,0
+MER-00001550,Clothing & Apparel,Canada,0,0
+MER-00001551,Grocery & Supermarket,USA,1,0
+MER-00001552,Travel & Airlines,South Korea,0,0
+MER-00001553,Home Improvement,India,0,0
+MER-00001554,Electronics & Technology,USA,1,0
+MER-00001555,Grocery & Supermarket,India,0,0
+MER-00001556,Electronics & Technology,USA,1,0
+MER-00001557,Restaurant & Dining,Netherlands,0,0
+MER-00001558,Healthcare & Pharmacy,USA,1,0
+MER-00001559,Online Retail,USA,1,0
+MER-00001560,Clothing & Apparel,Italy,0,0
+MER-00001561,Clothing & Apparel,UK,0,0
+MER-00001562,Home Improvement,USA,1,0
+MER-00001563,Travel & Airlines,China,0,1
+MER-00001564,Travel & Airlines,UK,0,0
+MER-00001565,Grocery & Supermarket,Canada,0,0
+MER-00001566,Healthcare & Pharmacy,Netherlands,0,0
+MER-00001567,Auto & Transportation,USA,1,0
+MER-00001568,Clothing & Apparel,USA,1,0
+MER-00001569,Online Retail,Romania,0,1
+MER-00001570,Restaurant & Dining,USA,1,0
+MER-00001571,Restaurant & Dining,Canada,0,0
+MER-00001572,Electronics & Technology,USA,1,0
+MER-00001573,Travel & Airlines,USA,1,0
+MER-00001574,Restaurant & Dining,USA,1,0
+MER-00001575,Hotel & Lodging,Brazil,0,0
+MER-00001576,Restaurant & Dining,Australia,0,0
+MER-00001577,Hotel & Lodging,UK,0,0
+MER-00001578,Restaurant & Dining,Netherlands,0,0
+MER-00001579,Entertainment & Streaming,UK,0,0
+MER-00001580,Travel & Airlines,South Africa,0,0
+MER-00001581,Travel & Airlines,USA,1,0
+MER-00001582,Grocery & Supermarket,Romania,0,1
+MER-00001583,Auto & Transportation,China,0,1
+MER-00001584,Grocery & Supermarket,Russia,0,1
+MER-00001585,Grocery & Supermarket,USA,1,0
+MER-00001586,Grocery & Supermarket,USA,1,0
+MER-00001587,Gas Station,Spain,0,0
+MER-00001588,Online Retail,UK,0,0
+MER-00001589,Grocery & Supermarket,Italy,0,0
+MER-00001590,Restaurant & Dining,UK,0,0
+MER-00001591,Entertainment & Streaming,USA,1,0
+MER-00001592,Healthcare & Pharmacy,USA,1,0
+MER-00001593,Grocery & Supermarket,India,0,0
+MER-00001594,Electronics & Technology,USA,1,0
+MER-00001595,Online Retail,UK,0,0
+MER-00001596,Electronics & Technology,Italy,0,0
+MER-00001597,Online Retail,Brazil,0,0
+MER-00001598,Home Improvement,USA,1,0
+MER-00001599,Clothing & Apparel,USA,1,0
+MER-00001600,Restaurant & Dining,USA,1,0
+MER-00001601,Hotel & Lodging,Mexico,0,0
+MER-00001602,Online Retail,Canada,0,0
+MER-00001603,Online Retail,USA,1,0
+MER-00001604,Online Retail,USA,1,0
+MER-00001605,Healthcare & Pharmacy,Australia,0,0
+MER-00001606,Online Retail,USA,1,0
+MER-00001607,Healthcare & Pharmacy,France,0,0
+MER-00001608,Restaurant & Dining,USA,1,0
+MER-00001609,Home Improvement,USA,1,0
+MER-00001610,Home Improvement,Canada,0,0
+MER-00001611,Healthcare & Pharmacy,France,0,0
+MER-00001612,Hotel & Lodging,UK,0,0
+MER-00001613,Healthcare & Pharmacy,Australia,0,0
+MER-00001614,Online Retail,USA,1,0
+MER-00001615,Online Retail,USA,1,0
+MER-00001616,Travel & Airlines,Canada,0,0
+MER-00001617,Restaurant & Dining,USA,1,0
+MER-00001618,Restaurant & Dining,India,0,0
+MER-00001619,Travel & Airlines,Germany,0,0
+MER-00001620,Healthcare & Pharmacy,USA,1,0
+MER-00001621,Travel & Airlines,Netherlands,0,0
+MER-00001622,Gas Station,Nigeria,0,1
+MER-00001623,Online Retail,USA,1,0
+MER-00001624,Entertainment & Streaming,Germany,0,0
+MER-00001625,Electronics & Technology,USA,1,0
+MER-00001626,Entertainment & Streaming,UK,0,0
+MER-00001627,Healthcare & Pharmacy,Canada,0,0
+MER-00001628,Gas Station,USA,1,0
+MER-00001629,Online Retail,Italy,0,0
+MER-00001630,Travel & Airlines,USA,1,0
+MER-00001631,Auto & Transportation,Netherlands,0,0
+MER-00001632,Gas Station,USA,1,0
+MER-00001633,Hotel & Lodging,Netherlands,0,0
+MER-00001634,Online Retail,Mexico,0,0
+MER-00001635,Online Retail,USA,1,0
+MER-00001636,Entertainment & Streaming,Netherlands,0,0
+MER-00001637,Healthcare & Pharmacy,USA,1,0
+MER-00001638,Travel & Airlines,USA,1,0
+MER-00001639,Grocery & Supermarket,Canada,0,0
+MER-00001640,Grocery & Supermarket,UAE,0,0
+MER-00001641,Travel & Airlines,USA,1,0
+MER-00001642,Clothing & Apparel,USA,1,0
+MER-00001643,Travel & Airlines,Russia,0,1
+MER-00001644,Hotel & Lodging,USA,1,0
+MER-00001645,Utilities & Telecom,Italy,0,0
+MER-00001646,Restaurant & Dining,South Africa,0,0
+MER-00001647,Travel & Airlines,Brazil,0,0
+MER-00001648,Electronics & Technology,USA,1,0
+MER-00001649,Auto & Transportation,USA,1,0
+MER-00001650,Electronics & Technology,China,0,1
+MER-00001651,Travel & Airlines,China,0,1
+MER-00001652,Healthcare & Pharmacy,USA,1,0
+MER-00001653,Electronics & Technology,Germany,0,0
+MER-00001654,Restaurant & Dining,USA,1,0
+MER-00001655,Electronics & Technology,Canada,0,0
+MER-00001656,Travel & Airlines,Australia,0,0
+MER-00001657,Restaurant & Dining,USA,1,0
+MER-00001658,Online Retail,USA,1,0
+MER-00001659,Home Improvement,USA,1,0
+MER-00001660,Hotel & Lodging,South Africa,0,0
+MER-00001661,Home Improvement,USA,1,0
+MER-00001662,Auto & Transportation,USA,1,0
+MER-00001663,Healthcare & Pharmacy,USA,1,0
+MER-00001664,Grocery & Supermarket,UK,0,0
+MER-00001665,Home Improvement,Romania,0,1
+MER-00001666,Entertainment & Streaming,China,0,1
+MER-00001667,Online Retail,Germany,0,0
+MER-00001668,Online Retail,USA,1,0
+MER-00001669,Grocery & Supermarket,USA,1,0
+MER-00001670,Clothing & Apparel,USA,1,0
+MER-00001671,Home Improvement,Italy,0,0
+MER-00001672,Grocery & Supermarket,UK,0,0
+MER-00001673,Electronics & Technology,Germany,0,0
+MER-00001674,Travel & Airlines,Brazil,0,0
+MER-00001675,Gas Station,USA,1,0
+MER-00001676,Healthcare & Pharmacy,USA,1,0
+MER-00001677,Electronics & Technology,UK,0,0
+MER-00001678,Travel & Airlines,India,0,0
+MER-00001679,Gas Station,Germany,0,0
+MER-00001680,Auto & Transportation,Japan,0,0
+MER-00001681,Online Retail,USA,1,0
+MER-00001682,Auto & Transportation,USA,1,0
+MER-00001683,Online Retail,USA,1,0
+MER-00001684,Travel & Airlines,USA,1,0
+MER-00001685,Travel & Airlines,USA,1,0
+MER-00001686,Gas Station,USA,1,0
+MER-00001687,Auto & Transportation,France,0,0
+MER-00001688,Healthcare & Pharmacy,USA,1,0
+MER-00001689,Clothing & Apparel,Romania,0,1
+MER-00001690,Grocery & Supermarket,USA,1,0
+MER-00001691,Grocery & Supermarket,UAE,0,0
+MER-00001692,Online Retail,USA,1,0
+MER-00001693,Auto & Transportation,USA,1,0
+MER-00001694,Clothing & Apparel,Australia,0,0
+MER-00001695,Electronics & Technology,USA,1,0
+MER-00001696,Electronics & Technology,Canada,0,0
+MER-00001697,Healthcare & Pharmacy,Italy,0,0
+MER-00001698,Healthcare & Pharmacy,Australia,0,0
+MER-00001699,Online Retail,Brazil,0,0
+MER-00001700,Clothing & Apparel,USA,1,0
+MER-00001701,Restaurant & Dining,Germany,0,0
+MER-00001702,Online Retail,USA,1,0
+MER-00001703,Gas Station,USA,1,0
+MER-00001704,Grocery & Supermarket,Netherlands,0,0
+MER-00001705,Gas Station,USA,1,0
+MER-00001706,Grocery & Supermarket,USA,1,0
+MER-00001707,Travel & Airlines,South Africa,0,0
+MER-00001708,Restaurant & Dining,USA,1,0
+MER-00001709,Online Retail,India,0,0
+MER-00001710,Online Retail,USA,1,0
+MER-00001711,Restaurant & Dining,UK,0,0
+MER-00001712,Gas Station,India,0,0
+MER-00001713,Grocery & Supermarket,Netherlands,0,0
+MER-00001714,Clothing & Apparel,USA,1,0
+MER-00001715,Restaurant & Dining,USA,1,0
+MER-00001716,Online Retail,USA,1,0
+MER-00001717,Clothing & Apparel,France,0,0
+MER-00001718,Online Retail,Canada,0,0
+MER-00001719,Electronics & Technology,Canada,0,0
+MER-00001720,Gas Station,France,0,0
+MER-00001721,Grocery & Supermarket,USA,1,0
+MER-00001722,Electronics & Technology,Germany,0,0
+MER-00001723,Hotel & Lodging,USA,1,0
+MER-00001724,Gas Station,South Korea,0,0
+MER-00001725,Online Retail,Germany,0,0
+MER-00001726,Electronics & Technology,USA,1,0
+MER-00001727,Utilities & Telecom,Romania,0,1
+MER-00001728,Online Retail,USA,1,0
+MER-00001729,Online Retail,Canada,0,0
+MER-00001730,Electronics & Technology,Australia,0,0
+MER-00001731,Grocery & Supermarket,Germany,0,0
+MER-00001732,Hotel & Lodging,Mexico,0,0
+MER-00001733,Travel & Airlines,USA,1,0
+MER-00001734,Gas Station,Netherlands,0,0
+MER-00001735,Online Retail,USA,1,0
+MER-00001736,Education,Spain,0,0
+MER-00001737,Electronics & Technology,Canada,0,0
+MER-00001738,Travel & Airlines,USA,1,0
+MER-00001739,Electronics & Technology,Germany,0,0
+MER-00001740,Restaurant & Dining,Canada,0,0
+MER-00001741,Grocery & Supermarket,USA,1,0
+MER-00001742,Restaurant & Dining,France,0,0
+MER-00001743,Gas Station,Australia,0,0
+MER-00001744,Online Retail,USA,1,0
+MER-00001745,Financial Services,Australia,0,0
+MER-00001746,Electronics & Technology,India,0,0
+MER-00001747,Healthcare & Pharmacy,India,0,0
+MER-00001748,Online Retail,USA,1,0
+MER-00001749,Gas Station,South Africa,0,0
+MER-00001750,Healthcare & Pharmacy,USA,1,0
+MER-00001751,Grocery & Supermarket,Australia,0,0
+MER-00001752,Travel & Airlines,USA,1,0
+MER-00001753,Clothing & Apparel,Mexico,0,0
+MER-00001754,Clothing & Apparel,USA,1,0
+MER-00001755,Online Retail,Russia,0,1
+MER-00001756,Grocery & Supermarket,UK,0,0
+MER-00001757,Auto & Transportation,Canada,0,0
+MER-00001758,Travel & Airlines,Canada,0,0
+MER-00001759,Healthcare & Pharmacy,USA,1,0
+MER-00001760,Auto & Transportation,Mexico,0,0
+MER-00001761,Grocery & Supermarket,USA,1,0
+MER-00001762,Electronics & Technology,Canada,0,0
+MER-00001763,Auto & Transportation,UK,0,0
+MER-00001764,Grocery & Supermarket,UK,0,0
+MER-00001765,Education,Canada,0,0
+MER-00001766,Education,USA,1,0
+MER-00001767,Gas Station,USA,1,0
+MER-00001768,Hotel & Lodging,India,0,0
+MER-00001769,Online Retail,Germany,0,0
+MER-00001770,Electronics & Technology,Australia,0,0
+MER-00001771,Auto & Transportation,USA,1,0
+MER-00001772,Utilities & Telecom,Italy,0,0
+MER-00001773,Hotel & Lodging,Russia,0,1
+MER-00001774,Entertainment & Streaming,USA,1,0
+MER-00001775,Education,USA,1,0
+MER-00001776,Grocery & Supermarket,USA,1,0
+MER-00001777,Gas Station,Canada,0,0
+MER-00001778,Online Retail,USA,1,0
+MER-00001779,Electronics & Technology,USA,1,0
+MER-00001780,Restaurant & Dining,Brazil,0,0
+MER-00001781,Online Retail,USA,1,0
+MER-00001782,Home Improvement,USA,1,0
+MER-00001783,Grocery & Supermarket,Australia,0,0
+MER-00001784,Gas Station,USA,1,0
+MER-00001785,Utilities & Telecom,USA,1,0
+MER-00001786,Gas Station,Canada,0,0
+MER-00001787,Entertainment & Streaming,USA,1,0
+MER-00001788,Grocery & Supermarket,USA,1,0
+MER-00001789,Grocery & Supermarket,Australia,0,0
+MER-00001790,Restaurant & Dining,Italy,0,0
+MER-00001791,Hotel & Lodging,Russia,0,1
+MER-00001792,Healthcare & Pharmacy,USA,1,0
+MER-00001793,Restaurant & Dining,USA,1,0
+MER-00001794,Online Retail,USA,1,0
+MER-00001795,Auto & Transportation,UK,0,0
+MER-00001796,Grocery & Supermarket,USA,1,0
+MER-00001797,Grocery & Supermarket,Canada,0,0
+MER-00001798,Online Retail,Australia,0,0
+MER-00001799,Auto & Transportation,Japan,0,0
+MER-00001800,Clothing & Apparel,UK,0,0
+MER-00001801,Restaurant & Dining,USA,1,0
+MER-00001802,Gas Station,USA,1,0
+MER-00001803,Online Retail,Mexico,0,0
+MER-00001804,Education,USA,1,0
+MER-00001805,Entertainment & Streaming,USA,1,0
+MER-00001806,Electronics & Technology,USA,1,0
+MER-00001807,Restaurant & Dining,Spain,0,0
+MER-00001808,Restaurant & Dining,Australia,0,0
+MER-00001809,Grocery & Supermarket,USA,1,0
+MER-00001810,Travel & Airlines,USA,1,0
+MER-00001811,Online Retail,Netherlands,0,0
+MER-00001812,Gas Station,France,0,0
+MER-00001813,Grocery & Supermarket,UK,0,0
+MER-00001814,Healthcare & Pharmacy,USA,1,0
+MER-00001815,Online Retail,USA,1,0
+MER-00001816,Healthcare & Pharmacy,USA,1,0
+MER-00001817,Gas Station,Brazil,0,0
+MER-00001818,Grocery & Supermarket,Australia,0,0
+MER-00001819,Gas Station,USA,1,0
+MER-00001820,Entertainment & Streaming,Germany,0,0
+MER-00001821,Grocery & Supermarket,USA,1,0
+MER-00001822,Healthcare & Pharmacy,USA,1,0
+MER-00001823,Online Retail,India,0,0
+MER-00001824,Home Improvement,Australia,0,0
+MER-00001825,Travel & Airlines,USA,1,0
+MER-00001826,Electronics & Technology,USA,1,0
+MER-00001827,Hotel & Lodging,Italy,0,0
+MER-00001828,Hotel & Lodging,Canada,0,0
+MER-00001829,Gas Station,USA,1,0
+MER-00001830,Online Retail,USA,1,0
+MER-00001831,Electronics & Technology,China,0,1
+MER-00001832,Education,USA,1,0
+MER-00001833,Online Retail,USA,1,0
+MER-00001834,Travel & Airlines,USA,1,0
+MER-00001835,Restaurant & Dining,Italy,0,0
+MER-00001836,Gas Station,Spain,0,0
+MER-00001837,Hotel & Lodging,Canada,0,0
+MER-00001838,Grocery & Supermarket,USA,1,0
+MER-00001839,Entertainment & Streaming,France,0,0
+MER-00001840,Grocery & Supermarket,Canada,0,0
+MER-00001841,Grocery & Supermarket,UK,0,0
+MER-00001842,Gas Station,USA,1,0
+MER-00001843,Home Improvement,USA,1,0
+MER-00001844,Grocery & Supermarket,USA,1,0
+MER-00001845,Hotel & Lodging,UK,0,0
+MER-00001846,Online Retail,USA,1,0
+MER-00001847,Healthcare & Pharmacy,France,0,0
+MER-00001848,Online Retail,USA,1,0
+MER-00001849,Online Retail,Mexico,0,0
+MER-00001850,Financial Services,USA,1,0
+MER-00001851,Restaurant & Dining,USA,1,0
+MER-00001852,Gas Station,Germany,0,0
+MER-00001853,Grocery & Supermarket,France,0,0
+MER-00001854,Healthcare & Pharmacy,USA,1,0
+MER-00001855,Grocery & Supermarket,USA,1,0
+MER-00001856,Clothing & Apparel,USA,1,0
+MER-00001857,Hotel & Lodging,Germany,0,0
+MER-00001858,Electronics & Technology,USA,1,0
+MER-00001859,Entertainment & Streaming,USA,1,0
+MER-00001860,Entertainment & Streaming,South Africa,0,0
+MER-00001861,Education,USA,1,0
+MER-00001862,Hotel & Lodging,USA,1,0
+MER-00001863,Restaurant & Dining,Germany,0,0
+MER-00001864,Hotel & Lodging,USA,1,0
+MER-00001865,Travel & Airlines,USA,1,0
+MER-00001866,Gas Station,UK,0,0
+MER-00001867,Restaurant & Dining,USA,1,0
+MER-00001868,Healthcare & Pharmacy,USA,1,0
+MER-00001869,Online Retail,Australia,0,0
+MER-00001870,Restaurant & Dining,France,0,0
+MER-00001871,Hotel & Lodging,Netherlands,0,0
+MER-00001872,Restaurant & Dining,USA,1,0
+MER-00001873,Education,UK,0,0
+MER-00001874,Electronics & Technology,Australia,0,0
+MER-00001875,Gas Station,USA,1,0
+MER-00001876,Restaurant & Dining,USA,1,0
+MER-00001877,Restaurant & Dining,USA,1,0
+MER-00001878,Restaurant & Dining,USA,1,0
+MER-00001879,Gas Station,USA,1,0
+MER-00001880,Grocery & Supermarket,India,0,0
+MER-00001881,Restaurant & Dining,Canada,0,0
+MER-00001882,Grocery & Supermarket,USA,1,0
+MER-00001883,Electronics & Technology,France,0,0
+MER-00001884,Gas Station,UK,0,0
+MER-00001885,Grocery & Supermarket,France,0,0
+MER-00001886,Entertainment & Streaming,USA,1,0
+MER-00001887,Entertainment & Streaming,Germany,0,0
+MER-00001888,Online Retail,China,0,1
+MER-00001889,Clothing & Apparel,Australia,0,0
+MER-00001890,Online Retail,USA,1,0
+MER-00001891,Travel & Airlines,Italy,0,0
+MER-00001892,Electronics & Technology,USA,1,0
+MER-00001893,Grocery & Supermarket,USA,1,0
+MER-00001894,Grocery & Supermarket,USA,1,0
+MER-00001895,Hotel & Lodging,Romania,0,1
+MER-00001896,Restaurant & Dining,USA,1,0
+MER-00001897,Gas Station,Germany,0,0
+MER-00001898,Electronics & Technology,Germany,0,0
+MER-00001899,Hotel & Lodging,USA,1,0
+MER-00001900,Clothing & Apparel,USA,1,0
+MER-00001901,Online Retail,USA,1,0
+MER-00001902,Hotel & Lodging,UK,0,0
+MER-00001903,Clothing & Apparel,USA,1,0
+MER-00001904,Online Retail,USA,1,0
+MER-00001905,Entertainment & Streaming,USA,1,0
+MER-00001906,Restaurant & Dining,USA,1,0
+MER-00001907,Grocery & Supermarket,USA,1,0
+MER-00001908,Healthcare & Pharmacy,USA,1,0
+MER-00001909,Restaurant & Dining,Canada,0,0
+MER-00001910,Gas Station,USA,1,0
+MER-00001911,Financial Services,USA,1,0
+MER-00001912,Gas Station,Spain,0,0
+MER-00001913,Home Improvement,USA,1,0
+MER-00001914,Healthcare & Pharmacy,Brazil,0,0
+MER-00001915,Grocery & Supermarket,USA,1,0
+MER-00001916,Clothing & Apparel,UAE,0,0
+MER-00001917,Grocery & Supermarket,USA,1,0
+MER-00001918,Healthcare & Pharmacy,Germany,0,0
+MER-00001919,Restaurant & Dining,USA,1,0
+MER-00001920,Gas Station,USA,1,0
+MER-00001921,Online Retail,Netherlands,0,0
+MER-00001922,Gas Station,USA,1,0
+MER-00001923,Home Improvement,Canada,0,0
+MER-00001924,Healthcare & Pharmacy,Spain,0,0
+MER-00001925,Travel & Airlines,USA,1,0
+MER-00001926,Healthcare & Pharmacy,USA,1,0
+MER-00001927,Home Improvement,USA,1,0
+MER-00001928,Healthcare & Pharmacy,UK,0,0
+MER-00001929,Auto & Transportation,Russia,0,1
+MER-00001930,Restaurant & Dining,USA,1,0
+MER-00001931,Auto & Transportation,Italy,0,0
+MER-00001932,Healthcare & Pharmacy,USA,1,0
+MER-00001933,Restaurant & Dining,Canada,0,0
+MER-00001934,Healthcare & Pharmacy,USA,1,0
+MER-00001935,Healthcare & Pharmacy,Mexico,0,0
+MER-00001936,Online Retail,USA,1,0
+MER-00001937,Travel & Airlines,Canada,0,0
+MER-00001938,Grocery & Supermarket,Brazil,0,0
+MER-00001939,Restaurant & Dining,India,0,0
+MER-00001940,Grocery & Supermarket,Germany,0,0
+MER-00001941,Gas Station,USA,1,0
+MER-00001942,Auto & Transportation,Romania,0,1
+MER-00001943,Restaurant & Dining,India,0,0
+MER-00001944,Travel & Airlines,USA,1,0
+MER-00001945,Hotel & Lodging,Canada,0,0
+MER-00001946,Entertainment & Streaming,USA,1,0
+MER-00001947,Online Retail,USA,1,0
+MER-00001948,Grocery & Supermarket,Germany,0,0
+MER-00001949,Hotel & Lodging,USA,1,0
+MER-00001950,Healthcare & Pharmacy,USA,1,0
+MER-00001951,Online Retail,Canada,0,0
+MER-00001952,Utilities & Telecom,USA,1,0
+MER-00001953,Online Retail,France,0,0
+MER-00001954,Grocery & Supermarket,Spain,0,0
+MER-00001955,Gas Station,UK,0,0
+MER-00001956,Auto & Transportation,USA,1,0
+MER-00001957,Entertainment & Streaming,France,0,0
+MER-00001958,Clothing & Apparel,USA,1,0
+MER-00001959,Auto & Transportation,UAE,0,0
+MER-00001960,Entertainment & Streaming,Netherlands,0,0
+MER-00001961,Gas Station,UK,0,0
+MER-00001962,Clothing & Apparel,UK,0,0
+MER-00001963,Gas Station,UK,0,0
+MER-00001964,Healthcare & Pharmacy,UK,0,0
+MER-00001965,Grocery & Supermarket,USA,1,0
+MER-00001966,Restaurant & Dining,USA,1,0
+MER-00001967,Travel & Airlines,USA,1,0
+MER-00001968,Healthcare & Pharmacy,USA,1,0
+MER-00001969,Clothing & Apparel,USA,1,0
+MER-00001970,Grocery & Supermarket,China,0,1
+MER-00001971,Electronics & Technology,USA,1,0
+MER-00001972,Entertainment & Streaming,Brazil,0,0
+MER-00001973,Electronics & Technology,UK,0,0
+MER-00001974,Travel & Airlines,Australia,0,0
+MER-00001975,Hotel & Lodging,Brazil,0,0
+MER-00001976,Grocery & Supermarket,USA,1,0
+MER-00001977,Electronics & Technology,USA,1,0
+MER-00001978,Gas Station,India,0,0
+MER-00001979,Hotel & Lodging,USA,1,0
+MER-00001980,Restaurant & Dining,USA,1,0
+MER-00001981,Grocery & Supermarket,UK,0,0
+MER-00001982,Gas Station,USA,1,0
+MER-00001983,Grocery & Supermarket,USA,1,0
+MER-00001984,Restaurant & Dining,Canada,0,0
+MER-00001985,Online Retail,Brazil,0,0
+MER-00001986,Hotel & Lodging,USA,1,0
+MER-00001987,Gas Station,China,0,1
+MER-00001988,Restaurant & Dining,UK,0,0
+MER-00001989,Healthcare & Pharmacy,Netherlands,0,0
+MER-00001990,Gas Station,Mexico,0,0
+MER-00001991,Restaurant & Dining,UK,0,0
+MER-00001992,Hotel & Lodging,Mexico,0,0
+MER-00001993,Online Retail,USA,1,0
+MER-00001994,Online Retail,Mexico,0,0
+MER-00001995,Healthcare & Pharmacy,Brazil,0,0
+MER-00001996,Restaurant & Dining,Canada,0,0
+MER-00001997,Online Retail,Germany,0,0
+MER-00001998,Travel & Airlines,Australia,0,0
+MER-00001999,Online Retail,UAE,0,0
+MER-00002000,Restaurant & Dining,USA,1,0
+MER-00002001,Auto & Transportation,UK,0,0
+MER-00002002,Restaurant & Dining,USA,1,0
+MER-00002003,Restaurant & Dining,USA,1,0
+MER-00002004,Grocery & Supermarket,USA,1,0
+MER-00002005,Education,France,0,0
+MER-00002006,Electronics & Technology,USA,1,0
+MER-00002007,Gas Station,France,0,0
+MER-00002008,Gas Station,Nigeria,0,1
+MER-00002009,Online Retail,USA,1,0
+MER-00002010,Online Retail,USA,1,0
+MER-00002011,Online Retail,India,0,0
+MER-00002012,Online Retail,South Africa,0,0
+MER-00002013,Restaurant & Dining,Australia,0,0
+MER-00002014,Gas Station,USA,1,0
+MER-00002015,Restaurant & Dining,UK,0,0
+MER-00002016,Restaurant & Dining,Netherlands,0,0
+MER-00002017,Travel & Airlines,Germany,0,0
+MER-00002018,Grocery & Supermarket,USA,1,0
+MER-00002019,Gas Station,USA,1,0
+MER-00002020,Travel & Airlines,USA,1,0
+MER-00002021,Restaurant & Dining,Italy,0,0
+MER-00002022,Hotel & Lodging,USA,1,0
+MER-00002023,Clothing & Apparel,USA,1,0
+MER-00002024,Clothing & Apparel,Italy,0,0
+MER-00002025,Grocery & Supermarket,Australia,0,0
+MER-00002026,Restaurant & Dining,USA,1,0
+MER-00002027,Entertainment & Streaming,Germany,0,0
+MER-00002028,Travel & Airlines,USA,1,0
+MER-00002029,Grocery & Supermarket,Netherlands,0,0
+MER-00002030,Home Improvement,USA,1,0
+MER-00002031,Healthcare & Pharmacy,USA,1,0
+MER-00002032,Grocery & Supermarket,USA,1,0
+MER-00002033,Restaurant & Dining,USA,1,0
+MER-00002034,Education,Australia,0,0
+MER-00002035,Online Retail,Australia,0,0
+MER-00002036,Gas Station,USA,1,0
+MER-00002037,Gas Station,UK,0,0
+MER-00002038,Grocery & Supermarket,USA,1,0
+MER-00002039,Entertainment & Streaming,Germany,0,0
+MER-00002040,Entertainment & Streaming,USA,1,0
+MER-00002041,Entertainment & Streaming,India,0,0
+MER-00002042,Home Improvement,Germany,0,0
+MER-00002043,Clothing & Apparel,South Korea,0,0
+MER-00002044,Grocery & Supermarket,USA,1,0
+MER-00002045,Gas Station,USA,1,0
+MER-00002046,Gas Station,USA,1,0
+MER-00002047,Restaurant & Dining,South Africa,0,0
+MER-00002048,Online Retail,France,0,0
+MER-00002049,Clothing & Apparel,USA,1,0
+MER-00002050,Travel & Airlines,Mexico,0,0
+MER-00002051,Entertainment & Streaming,Canada,0,0
+MER-00002052,Grocery & Supermarket,USA,1,0
+MER-00002053,Gas Station,USA,1,0
+MER-00002054,Grocery & Supermarket,Australia,0,0
+MER-00002055,Gas Station,Canada,0,0
+MER-00002056,Restaurant & Dining,USA,1,0
+MER-00002057,Hotel & Lodging,USA,1,0
+MER-00002058,Healthcare & Pharmacy,USA,1,0
+MER-00002059,Entertainment & Streaming,France,0,0
+MER-00002060,Electronics & Technology,USA,1,0
+MER-00002061,Gas Station,USA,1,0
+MER-00002062,Grocery & Supermarket,Italy,0,0
+MER-00002063,Online Retail,South Korea,0,0
+MER-00002064,Auto & Transportation,USA,1,0
+MER-00002065,Travel & Airlines,Italy,0,0
+MER-00002066,Electronics & Technology,Canada,0,0
+MER-00002067,Home Improvement,UK,0,0
+MER-00002068,Travel & Airlines,USA,1,0
+MER-00002069,Gas Station,UAE,0,0
+MER-00002070,Entertainment & Streaming,USA,1,0
+MER-00002071,Hotel & Lodging,South Korea,0,0
+MER-00002072,Auto & Transportation,France,0,0
+MER-00002073,Hotel & Lodging,Netherlands,0,0
+MER-00002074,Home Improvement,USA,1,0
+MER-00002075,Online Retail,UK,0,0
+MER-00002076,Education,Netherlands,0,0
+MER-00002077,Online Retail,China,0,1
+MER-00002078,Gas Station,USA,1,0
+MER-00002079,Travel & Airlines,USA,1,0
+MER-00002080,Grocery & Supermarket,USA,1,0
+MER-00002081,Entertainment & Streaming,Australia,0,0
+MER-00002082,Entertainment & Streaming,Australia,0,0
+MER-00002083,Clothing & Apparel,Australia,0,0
+MER-00002084,Entertainment & Streaming,USA,1,0
+MER-00002085,Grocery & Supermarket,USA,1,0
+MER-00002086,Clothing & Apparel,Australia,0,0
+MER-00002087,Travel & Airlines,USA,1,0
+MER-00002088,Hotel & Lodging,Canada,0,0
+MER-00002089,Online Retail,USA,1,0
+MER-00002090,Online Retail,UK,0,0
+MER-00002091,Online Retail,France,0,0
+MER-00002092,Electronics & Technology,India,0,0
+MER-00002093,Grocery & Supermarket,Canada,0,0
+MER-00002094,Gas Station,Australia,0,0
+MER-00002095,Entertainment & Streaming,South Korea,0,0
+MER-00002096,Online Retail,USA,1,0
+MER-00002097,Online Retail,France,0,0
+MER-00002098,Healthcare & Pharmacy,Canada,0,0
+MER-00002099,Grocery & Supermarket,USA,1,0
+MER-00002100,Healthcare & Pharmacy,USA,1,0
+MER-00002101,Electronics & Technology,UK,0,0
+MER-00002102,Online Retail,USA,1,0
+MER-00002103,Healthcare & Pharmacy,USA,1,0
+MER-00002104,Online Retail,Netherlands,0,0
+MER-00002105,Online Retail,USA,1,0
+MER-00002106,Grocery & Supermarket,USA,1,0
+MER-00002107,Education,UK,0,0
+MER-00002108,Online Retail,USA,1,0
+MER-00002109,Clothing & Apparel,USA,1,0
+MER-00002110,Online Retail,Australia,0,0
+MER-00002111,Restaurant & Dining,USA,1,0
+MER-00002112,Entertainment & Streaming,Canada,0,0
+MER-00002113,Electronics & Technology,UK,0,0
+MER-00002114,Home Improvement,Germany,0,0
+MER-00002115,Electronics & Technology,Australia,0,0
+MER-00002116,Entertainment & Streaming,USA,1,0
+MER-00002117,Grocery & Supermarket,Spain,0,0
+MER-00002118,Gas Station,Mexico,0,0
+MER-00002119,Hotel & Lodging,Australia,0,0
+MER-00002120,Hotel & Lodging,USA,1,0
+MER-00002121,Healthcare & Pharmacy,USA,1,0
+MER-00002122,Healthcare & Pharmacy,China,0,1
+MER-00002123,Grocery & Supermarket,USA,1,0
+MER-00002124,Auto & Transportation,Germany,0,0
+MER-00002125,Online Retail,India,0,0
+MER-00002126,Entertainment & Streaming,USA,1,0
+MER-00002127,Entertainment & Streaming,USA,1,0
+MER-00002128,Gas Station,USA,1,0
+MER-00002129,Online Retail,Japan,0,0
+MER-00002130,Grocery & Supermarket,France,0,0
+MER-00002131,Grocery & Supermarket,Brazil,0,0
+MER-00002132,Gas Station,Germany,0,0
+MER-00002133,Grocery & Supermarket,Australia,0,0
+MER-00002134,Entertainment & Streaming,Australia,0,0
+MER-00002135,Travel & Airlines,USA,1,0
+MER-00002136,Online Retail,USA,1,0
+MER-00002137,Gas Station,USA,1,0
+MER-00002138,Online Retail,USA,1,0
+MER-00002139,Electronics & Technology,USA,1,0
+MER-00002140,Home Improvement,Italy,0,0
+MER-00002141,Online Retail,UK,0,0
+MER-00002142,Entertainment & Streaming,USA,1,0
+MER-00002143,Clothing & Apparel,China,0,1
+MER-00002144,Online Retail,UK,0,0
+MER-00002145,Restaurant & Dining,Russia,0,1
+MER-00002146,Online Retail,USA,1,0
+MER-00002147,Online Retail,USA,1,0
+MER-00002148,Entertainment & Streaming,Brazil,0,0
+MER-00002149,Restaurant & Dining,USA,1,0
+MER-00002150,Gas Station,Canada,0,0
+MER-00002151,Hotel & Lodging,USA,1,0
+MER-00002152,Grocery & Supermarket,Nigeria,0,1
+MER-00002153,Online Retail,USA,1,0
+MER-00002154,Entertainment & Streaming,USA,1,0
+MER-00002155,Restaurant & Dining,Canada,0,0
+MER-00002156,Grocery & Supermarket,South Korea,0,0
+MER-00002157,Clothing & Apparel,USA,1,0
+MER-00002158,Online Retail,USA,1,0
+MER-00002159,Restaurant & Dining,Spain,0,0
+MER-00002160,Entertainment & Streaming,USA,1,0
+MER-00002161,Gas Station,USA,1,0
+MER-00002162,Healthcare & Pharmacy,Netherlands,0,0
+MER-00002163,Hotel & Lodging,USA,1,0
+MER-00002164,Gas Station,France,0,0
+MER-00002165,Online Retail,USA,1,0
+MER-00002166,Home Improvement,Australia,0,0
+MER-00002167,Entertainment & Streaming,Germany,0,0
+MER-00002168,Clothing & Apparel,Germany,0,0
+MER-00002169,Online Retail,Australia,0,0
+MER-00002170,Healthcare & Pharmacy,UK,0,0
+MER-00002171,Restaurant & Dining,USA,1,0
+MER-00002172,Online Retail,UK,0,0
+MER-00002173,Financial Services,USA,1,0
+MER-00002174,Healthcare & Pharmacy,Italy,0,0
+MER-00002175,Gas Station,Brazil,0,0
+MER-00002176,Healthcare & Pharmacy,USA,1,0
+MER-00002177,Utilities & Telecom,Canada,0,0
+MER-00002178,Healthcare & Pharmacy,USA,1,0
+MER-00002179,Hotel & Lodging,USA,1,0
+MER-00002180,Healthcare & Pharmacy,USA,1,0
+MER-00002181,Entertainment & Streaming,USA,1,0
+MER-00002182,Financial Services,Brazil,0,0
+MER-00002183,Grocery & Supermarket,Germany,0,0
+MER-00002184,Gas Station,UAE,0,0
+MER-00002185,Healthcare & Pharmacy,USA,1,0
+MER-00002186,Grocery & Supermarket,Australia,0,0
+MER-00002187,Electronics & Technology,USA,1,0
+MER-00002188,Restaurant & Dining,USA,1,0
+MER-00002189,Electronics & Technology,Canada,0,0
+MER-00002190,Clothing & Apparel,Canada,0,0
+MER-00002191,Gas Station,UK,0,0
+MER-00002192,Home Improvement,India,0,0
+MER-00002193,Grocery & Supermarket,Canada,0,0
+MER-00002194,Restaurant & Dining,India,0,0
+MER-00002195,Restaurant & Dining,USA,1,0
+MER-00002196,Online Retail,Brazil,0,0
+MER-00002197,Entertainment & Streaming,USA,1,0
+MER-00002198,Gas Station,Canada,0,0
+MER-00002199,Online Retail,France,0,0
+MER-00002200,Clothing & Apparel,India,0,0
+MER-00002201,Grocery & Supermarket,USA,1,0
+MER-00002202,Hotel & Lodging,USA,1,0
+MER-00002203,Hotel & Lodging,Mexico,0,0
+MER-00002204,Restaurant & Dining,USA,1,0
+MER-00002205,Electronics & Technology,Australia,0,0
+MER-00002206,Auto & Transportation,USA,1,0
+MER-00002207,Restaurant & Dining,USA,1,0
+MER-00002208,Clothing & Apparel,Spain,0,0
+MER-00002209,Restaurant & Dining,USA,1,0
+MER-00002210,Gas Station,USA,1,0
+MER-00002211,Travel & Airlines,USA,1,0
+MER-00002212,Travel & Airlines,Germany,0,0
+MER-00002213,Home Improvement,USA,1,0
+MER-00002214,Online Retail,USA,1,0
+MER-00002215,Hotel & Lodging,Brazil,0,0
+MER-00002216,Restaurant & Dining,USA,1,0
+MER-00002217,Gas Station,USA,1,0
+MER-00002218,Entertainment & Streaming,Germany,0,0
+MER-00002219,Grocery & Supermarket,USA,1,0
+MER-00002220,Clothing & Apparel,Australia,0,0
+MER-00002221,Home Improvement,Italy,0,0
+MER-00002222,Travel & Airlines,Romania,0,1
+MER-00002223,Grocery & Supermarket,Netherlands,0,0
+MER-00002224,Restaurant & Dining,Spain,0,0
+MER-00002225,Grocery & Supermarket,USA,1,0
+MER-00002226,Gas Station,USA,1,0
+MER-00002227,Healthcare & Pharmacy,UK,0,0
+MER-00002228,Grocery & Supermarket,Australia,0,0
+MER-00002229,Restaurant & Dining,USA,1,0
+MER-00002230,Hotel & Lodging,China,0,1
+MER-00002231,Electronics & Technology,Canada,0,0
+MER-00002232,Healthcare & Pharmacy,USA,1,0
+MER-00002233,Hotel & Lodging,Italy,0,0
+MER-00002234,Gas Station,USA,1,0
+MER-00002235,Electronics & Technology,USA,1,0
+MER-00002236,Restaurant & Dining,USA,1,0
+MER-00002237,Entertainment & Streaming,Germany,0,0
+MER-00002238,Online Retail,France,0,0
+MER-00002239,Online Retail,USA,1,0
+MER-00002240,Home Improvement,USA,1,0
+MER-00002241,Gas Station,Canada,0,0
+MER-00002242,Hotel & Lodging,UK,0,0
+MER-00002243,Electronics & Technology,UK,0,0
+MER-00002244,Gas Station,Canada,0,0
+MER-00002245,Online Retail,USA,1,0
+MER-00002246,Restaurant & Dining,China,0,1
+MER-00002247,Entertainment & Streaming,Mexico,0,0
+MER-00002248,Hotel & Lodging,Canada,0,0
+MER-00002249,Online Retail,USA,1,0
+MER-00002250,Clothing & Apparel,USA,1,0
+MER-00002251,Restaurant & Dining,Canada,0,0
+MER-00002252,Gas Station,Australia,0,0
+MER-00002253,Electronics & Technology,UK,0,0
+MER-00002254,Restaurant & Dining,Nigeria,0,1
+MER-00002255,Online Retail,USA,1,0
+MER-00002256,Travel & Airlines,USA,1,0
+MER-00002257,Education,Germany,0,0
+MER-00002258,Restaurant & Dining,USA,1,0
+MER-00002259,Healthcare & Pharmacy,USA,1,0
+MER-00002260,Home Improvement,Italy,0,0
+MER-00002261,Restaurant & Dining,USA,1,0
+MER-00002262,Electronics & Technology,Canada,0,0
+MER-00002263,Entertainment & Streaming,India,0,0
+MER-00002264,Electronics & Technology,USA,1,0
+MER-00002265,Electronics & Technology,France,0,0
+MER-00002266,Online Retail,UK,0,0
+MER-00002267,Grocery & Supermarket,USA,1,0
+MER-00002268,Travel & Airlines,USA,1,0
+MER-00002269,Gas Station,USA,1,0
+MER-00002270,Gas Station,France,0,0
+MER-00002271,Online Retail,Germany,0,0
+MER-00002272,Restaurant & Dining,USA,1,0
+MER-00002273,Online Retail,Canada,0,0
+MER-00002274,Gas Station,Germany,0,0
+MER-00002275,Clothing & Apparel,Germany,0,0
+MER-00002276,Entertainment & Streaming,Canada,0,0
+MER-00002277,Healthcare & Pharmacy,USA,1,0
+MER-00002278,Grocery & Supermarket,UK,0,0
+MER-00002279,Restaurant & Dining,USA,1,0
+MER-00002280,Healthcare & Pharmacy,USA,1,0
+MER-00002281,Gas Station,Canada,0,0
+MER-00002282,Clothing & Apparel,USA,1,0
+MER-00002283,Clothing & Apparel,USA,1,0
+MER-00002284,Travel & Airlines,Australia,0,0
+MER-00002285,Grocery & Supermarket,Spain,0,0
+MER-00002286,Gas Station,Mexico,0,0
+MER-00002287,Grocery & Supermarket,Italy,0,0
+MER-00002288,Restaurant & Dining,USA,1,0
+MER-00002289,Electronics & Technology,USA,1,0
+MER-00002290,Restaurant & Dining,USA,1,0
+MER-00002291,Electronics & Technology,Netherlands,0,0
+MER-00002292,Clothing & Apparel,USA,1,0
+MER-00002293,Clothing & Apparel,Spain,0,0
+MER-00002294,Clothing & Apparel,Netherlands,0,0
+MER-00002295,Gas Station,Canada,0,0
+MER-00002296,Hotel & Lodging,USA,1,0
+MER-00002297,Online Retail,Canada,0,0
+MER-00002298,Gas Station,USA,1,0
+MER-00002299,Home Improvement,USA,1,0
+MER-00002300,Auto & Transportation,USA,1,0
+MER-00002301,Online Retail,USA,1,0
+MER-00002302,Clothing & Apparel,USA,1,0
+MER-00002303,Utilities & Telecom,UK,0,0
+MER-00002304,Auto & Transportation,USA,1,0
+MER-00002305,Restaurant & Dining,Italy,0,0
+MER-00002306,Grocery & Supermarket,Brazil,0,0
+MER-00002307,Gas Station,USA,1,0
+MER-00002308,Gas Station,Netherlands,0,0
+MER-00002309,Restaurant & Dining,Russia,0,1
+MER-00002310,Online Retail,USA,1,0
+MER-00002311,Electronics & Technology,USA,1,0
+MER-00002312,Restaurant & Dining,Canada,0,0
+MER-00002313,Home Improvement,USA,1,0
+MER-00002314,Healthcare & Pharmacy,South Korea,0,0
+MER-00002315,Grocery & Supermarket,France,0,0
+MER-00002316,Education,USA,1,0
+MER-00002317,Restaurant & Dining,UK,0,0
+MER-00002318,Entertainment & Streaming,USA,1,0
+MER-00002319,Electronics & Technology,Canada,0,0
+MER-00002320,Online Retail,Australia,0,0
+MER-00002321,Clothing & Apparel,USA,1,0
+MER-00002322,Electronics & Technology,USA,1,0
+MER-00002323,Electronics & Technology,USA,1,0
+MER-00002324,Clothing & Apparel,USA,1,0
+MER-00002325,Restaurant & Dining,USA,1,0
+MER-00002326,Entertainment & Streaming,USA,1,0
+MER-00002327,Travel & Airlines,USA,1,0
+MER-00002328,Healthcare & Pharmacy,Japan,0,0
+MER-00002329,Entertainment & Streaming,Germany,0,0
+MER-00002330,Healthcare & Pharmacy,USA,1,0
+MER-00002331,Clothing & Apparel,Australia,0,0
+MER-00002332,Restaurant & Dining,USA,1,0
+MER-00002333,Grocery & Supermarket,Canada,0,0
+MER-00002334,Healthcare & Pharmacy,Italy,0,0
+MER-00002335,Grocery & Supermarket,Canada,0,0
+MER-00002336,Restaurant & Dining,USA,1,0
+MER-00002337,Gas Station,Nigeria,0,1
+MER-00002338,Restaurant & Dining,Germany,0,0
+MER-00002339,Education,India,0,0
+MER-00002340,Healthcare & Pharmacy,USA,1,0
+MER-00002341,Grocery & Supermarket,USA,1,0
+MER-00002342,Financial Services,Canada,0,0
+MER-00002343,Auto & Transportation,USA,1,0
+MER-00002344,Entertainment & Streaming,Canada,0,0
+MER-00002345,Electronics & Technology,France,0,0
+MER-00002346,Gas Station,USA,1,0
+MER-00002347,Travel & Airlines,UK,0,0
+MER-00002348,Online Retail,Australia,0,0
+MER-00002349,Healthcare & Pharmacy,Japan,0,0
+MER-00002350,Entertainment & Streaming,USA,1,0
+MER-00002351,Restaurant & Dining,Russia,0,1
+MER-00002352,Restaurant & Dining,USA,1,0
+MER-00002353,Clothing & Apparel,USA,1,0
+MER-00002354,Restaurant & Dining,Germany,0,0
+MER-00002355,Restaurant & Dining,USA,1,0
+MER-00002356,Entertainment & Streaming,China,0,1
+MER-00002357,Entertainment & Streaming,Italy,0,0
+MER-00002358,Online Retail,South Korea,0,0
+MER-00002359,Financial Services,USA,1,0
+MER-00002360,Restaurant & Dining,USA,1,0
+MER-00002361,Restaurant & Dining,Netherlands,0,0
+MER-00002362,Grocery & Supermarket,Brazil,0,0
+MER-00002363,Online Retail,Spain,0,0
+MER-00002364,Healthcare & Pharmacy,USA,1,0
+MER-00002365,Grocery & Supermarket,USA,1,0
+MER-00002366,Grocery & Supermarket,USA,1,0
+MER-00002367,Online Retail,USA,1,0
+MER-00002368,Online Retail,USA,1,0
+MER-00002369,Restaurant & Dining,UAE,0,0
+MER-00002370,Grocery & Supermarket,USA,1,0
+MER-00002371,Entertainment & Streaming,USA,1,0
+MER-00002372,Restaurant & Dining,France,0,0
+MER-00002373,Gas Station,India,0,0
+MER-00002374,Online Retail,USA,1,0
+MER-00002375,Online Retail,France,0,0
+MER-00002376,Restaurant & Dining,USA,1,0
+MER-00002377,Entertainment & Streaming,USA,1,0
+MER-00002378,Entertainment & Streaming,USA,1,0
+MER-00002379,Grocery & Supermarket,Italy,0,0
+MER-00002380,Restaurant & Dining,Brazil,0,0
+MER-00002381,Hotel & Lodging,Germany,0,0
+MER-00002382,Clothing & Apparel,Italy,0,0
+MER-00002383,Restaurant & Dining,USA,1,0
+MER-00002384,Grocery & Supermarket,USA,1,0
+MER-00002385,Clothing & Apparel,Mexico,0,0
+MER-00002386,Entertainment & Streaming,Brazil,0,0
+MER-00002387,Hotel & Lodging,USA,1,0
+MER-00002388,Hotel & Lodging,USA,1,0
+MER-00002389,Entertainment & Streaming,USA,1,0
+MER-00002390,Travel & Airlines,USA,1,0
+MER-00002391,Hotel & Lodging,Mexico,0,0
+MER-00002392,Utilities & Telecom,USA,1,0
+MER-00002393,Gas Station,Japan,0,0
+MER-00002394,Healthcare & Pharmacy,Mexico,0,0
+MER-00002395,Electronics & Technology,Italy,0,0
+MER-00002396,Gas Station,Brazil,0,0
+MER-00002397,Home Improvement,UK,0,0
+MER-00002398,Restaurant & Dining,France,0,0
+MER-00002399,Electronics & Technology,USA,1,0
+MER-00002400,Healthcare & Pharmacy,USA,1,0
+MER-00002401,Travel & Airlines,Germany,0,0
+MER-00002402,Home Improvement,USA,1,0
+MER-00002403,Online Retail,China,0,1
+MER-00002404,Online Retail,USA,1,0
+MER-00002405,Travel & Airlines,USA,1,0
+MER-00002406,Home Improvement,Australia,0,0
+MER-00002407,Education,USA,1,0
+MER-00002408,Auto & Transportation,USA,1,0
+MER-00002409,Clothing & Apparel,Australia,0,0
+MER-00002410,Online Retail,USA,1,0
+MER-00002411,Restaurant & Dining,UK,0,0
+MER-00002412,Auto & Transportation,USA,1,0
+MER-00002413,Gas Station,Germany,0,0
+MER-00002414,Grocery & Supermarket,India,0,0
+MER-00002415,Travel & Airlines,USA,1,0
+MER-00002416,Hotel & Lodging,Spain,0,0
+MER-00002417,Healthcare & Pharmacy,Romania,0,1
+MER-00002418,Online Retail,USA,1,0
+MER-00002419,Clothing & Apparel,USA,1,0
+MER-00002420,Healthcare & Pharmacy,Australia,0,0
+MER-00002421,Clothing & Apparel,France,0,0
+MER-00002422,Clothing & Apparel,India,0,0
+MER-00002423,Clothing & Apparel,Mexico,0,0
+MER-00002424,Hotel & Lodging,South Korea,0,0
+MER-00002425,Grocery & Supermarket,USA,1,0
+MER-00002426,Gas Station,Romania,0,1
+MER-00002427,Gas Station,USA,1,0
+MER-00002428,Online Retail,USA,1,0
+MER-00002429,Gas Station,USA,1,0
+MER-00002430,Restaurant & Dining,USA,1,0
+MER-00002431,Gas Station,Netherlands,0,0
+MER-00002432,Electronics & Technology,USA,1,0
+MER-00002433,Healthcare & Pharmacy,Australia,0,0
+MER-00002434,Electronics & Technology,USA,1,0
+MER-00002435,Grocery & Supermarket,Russia,0,1
+MER-00002436,Entertainment & Streaming,Brazil,0,0
+MER-00002437,Grocery & Supermarket,India,0,0
+MER-00002438,Online Retail,France,0,0
+MER-00002439,Grocery & Supermarket,USA,1,0
+MER-00002440,Electronics & Technology,UK,0,0
+MER-00002441,Gas Station,USA,1,0
+MER-00002442,Hotel & Lodging,USA,1,0
+MER-00002443,Grocery & Supermarket,USA,1,0
+MER-00002444,Grocery & Supermarket,China,0,1
+MER-00002445,Auto & Transportation,Spain,0,0
+MER-00002446,Home Improvement,Canada,0,0
+MER-00002447,Restaurant & Dining,USA,1,0
+MER-00002448,Auto & Transportation,UK,0,0
+MER-00002449,Grocery & Supermarket,UAE,0,0
+MER-00002450,Gas Station,USA,1,0
+MER-00002451,Online Retail,USA,1,0
+MER-00002452,Healthcare & Pharmacy,Italy,0,0
+MER-00002453,Restaurant & Dining,UK,0,0
+MER-00002454,Online Retail,Germany,0,0
+MER-00002455,Grocery & Supermarket,USA,1,0
+MER-00002456,Auto & Transportation,USA,1,0
+MER-00002457,Grocery & Supermarket,USA,1,0
+MER-00002458,Grocery & Supermarket,Germany,0,0
+MER-00002459,Gas Station,USA,1,0
+MER-00002460,Gas Station,USA,1,0
+MER-00002461,Grocery & Supermarket,India,0,0
+MER-00002462,Restaurant & Dining,France,0,0
+MER-00002463,Grocery & Supermarket,Mexico,0,0
+MER-00002464,Gas Station,Canada,0,0
+MER-00002465,Gas Station,Australia,0,0
+MER-00002466,Grocery & Supermarket,Germany,0,0
+MER-00002467,Grocery & Supermarket,USA,1,0
+MER-00002468,Healthcare & Pharmacy,USA,1,0
+MER-00002469,Electronics & Technology,USA,1,0
+MER-00002470,Gas Station,Canada,0,0
+MER-00002471,Entertainment & Streaming,USA,1,0
+MER-00002472,Online Retail,USA,1,0
+MER-00002473,Restaurant & Dining,UK,0,0
+MER-00002474,Healthcare & Pharmacy,USA,1,0
+MER-00002475,Electronics & Technology,UAE,0,0
+MER-00002476,Hotel & Lodging,Italy,0,0
+MER-00002477,Travel & Airlines,Japan,0,0
+MER-00002478,Online Retail,Russia,0,1
+MER-00002479,Restaurant & Dining,Spain,0,0
+MER-00002480,Electronics & Technology,USA,1,0
+MER-00002481,Entertainment & Streaming,Netherlands,0,0
+MER-00002482,Electronics & Technology,Germany,0,0
+MER-00002483,Clothing & Apparel,UK,0,0
+MER-00002484,Home Improvement,Australia,0,0
+MER-00002485,Home Improvement,Germany,0,0
+MER-00002486,Entertainment & Streaming,Canada,0,0
+MER-00002487,Online Retail,Germany,0,0
+MER-00002488,Entertainment & Streaming,Spain,0,0
+MER-00002489,Home Improvement,Germany,0,0
+MER-00002490,Gas Station,Australia,0,0
+MER-00002491,Grocery & Supermarket,France,0,0
+MER-00002492,Healthcare & Pharmacy,USA,1,0
+MER-00002493,Travel & Airlines,France,0,0
+MER-00002494,Restaurant & Dining,UAE,0,0
+MER-00002495,Restaurant & Dining,USA,1,0
+MER-00002496,Gas Station,UK,0,0
+MER-00002497,Healthcare & Pharmacy,USA,1,0
+MER-00002498,Electronics & Technology,UK,0,0
+MER-00002499,Gas Station,Australia,0,0
+MER-00002500,Online Retail,USA,1,0
+MER-00002501,Grocery & Supermarket,Nigeria,0,1
+MER-00002502,Grocery & Supermarket,UK,0,0
+MER-00002503,Grocery & Supermarket,Spain,0,0
+MER-00002504,Online Retail,USA,1,0
+MER-00002505,Electronics & Technology,Brazil,0,0
+MER-00002506,Restaurant & Dining,USA,1,0
+MER-00002507,Healthcare & Pharmacy,USA,1,0
+MER-00002508,Hotel & Lodging,USA,1,0
+MER-00002509,Online Retail,Brazil,0,0
+MER-00002510,Gas Station,Mexico,0,0
+MER-00002511,Gas Station,France,0,0
+MER-00002512,Healthcare & Pharmacy,France,0,0
+MER-00002513,Restaurant & Dining,Canada,0,0
+MER-00002514,Healthcare & Pharmacy,USA,1,0
+MER-00002515,Hotel & Lodging,Australia,0,0
+MER-00002516,Healthcare & Pharmacy,USA,1,0
+MER-00002517,Healthcare & Pharmacy,UK,0,0
+MER-00002518,Online Retail,Italy,0,0
+MER-00002519,Online Retail,UK,0,0
+MER-00002520,Healthcare & Pharmacy,India,0,0
+MER-00002521,Auto & Transportation,France,0,0
+MER-00002522,Hotel & Lodging,USA,1,0
+MER-00002523,Clothing & Apparel,UK,0,0
+MER-00002524,Gas Station,Canada,0,0
+MER-00002525,Grocery & Supermarket,USA,1,0
+MER-00002526,Healthcare & Pharmacy,Australia,0,0
+MER-00002527,Online Retail,Australia,0,0
+MER-00002528,Healthcare & Pharmacy,France,0,0
+MER-00002529,Gas Station,Canada,0,0
+MER-00002530,Online Retail,Italy,0,0
+MER-00002531,Clothing & Apparel,USA,1,0
+MER-00002532,Restaurant & Dining,Australia,0,0
+MER-00002533,Auto & Transportation,Australia,0,0
+MER-00002534,Hotel & Lodging,USA,1,0
+MER-00002535,Electronics & Technology,France,0,0
+MER-00002536,Restaurant & Dining,USA,1,0
+MER-00002537,Online Retail,USA,1,0
+MER-00002538,Online Retail,Canada,0,0
+MER-00002539,Entertainment & Streaming,UK,0,0
+MER-00002540,Gas Station,Germany,0,0
+MER-00002541,Online Retail,Spain,0,0
+MER-00002542,Grocery & Supermarket,France,0,0
+MER-00002543,Electronics & Technology,USA,1,0
+MER-00002544,Grocery & Supermarket,USA,1,0
+MER-00002545,Online Retail,Canada,0,0
+MER-00002546,Restaurant & Dining,Russia,0,1
+MER-00002547,Restaurant & Dining,USA,1,0
+MER-00002548,Grocery & Supermarket,USA,1,0
+MER-00002549,Entertainment & Streaming,USA,1,0
+MER-00002550,Gas Station,USA,1,0
+MER-00002551,Travel & Airlines,France,0,0
+MER-00002552,Home Improvement,Canada,0,0
+MER-00002553,Travel & Airlines,Germany,0,0
+MER-00002554,Travel & Airlines,USA,1,0
+MER-00002555,Gas Station,USA,1,0
+MER-00002556,Healthcare & Pharmacy,USA,1,0
+MER-00002557,Restaurant & Dining,Australia,0,0
+MER-00002558,Online Retail,USA,1,0
+MER-00002559,Online Retail,USA,1,0
+MER-00002560,Restaurant & Dining,USA,1,0
+MER-00002561,Grocery & Supermarket,Canada,0,0
+MER-00002562,Healthcare & Pharmacy,Mexico,0,0
+MER-00002563,Clothing & Apparel,UK,0,0
+MER-00002564,Grocery & Supermarket,Australia,0,0
+MER-00002565,Restaurant & Dining,USA,1,0
+MER-00002566,Restaurant & Dining,South Korea,0,0
+MER-00002567,Grocery & Supermarket,USA,1,0
+MER-00002568,Restaurant & Dining,USA,1,0
+MER-00002569,Online Retail,Brazil,0,0
+MER-00002570,Electronics & Technology,China,0,1
+MER-00002571,Grocery & Supermarket,UK,0,0
+MER-00002572,Online Retail,USA,1,0
+MER-00002573,Online Retail,USA,1,0
+MER-00002574,Auto & Transportation,UK,0,0
+MER-00002575,Auto & Transportation,USA,1,0
+MER-00002576,Auto & Transportation,UK,0,0
+MER-00002577,Restaurant & Dining,UK,0,0
+MER-00002578,Restaurant & Dining,USA,1,0
+MER-00002579,Grocery & Supermarket,USA,1,0
+MER-00002580,Home Improvement,USA,1,0
+MER-00002581,Restaurant & Dining,Italy,0,0
+MER-00002582,Entertainment & Streaming,Canada,0,0
+MER-00002583,Gas Station,France,0,0
+MER-00002584,Restaurant & Dining,USA,1,0
+MER-00002585,Healthcare & Pharmacy,USA,1,0
+MER-00002586,Healthcare & Pharmacy,China,0,1
+MER-00002587,Restaurant & Dining,Australia,0,0
+MER-00002588,Online Retail,India,0,0
+MER-00002589,Online Retail,Germany,0,0
+MER-00002590,Utilities & Telecom,USA,1,0
+MER-00002591,Healthcare & Pharmacy,Spain,0,0
+MER-00002592,Restaurant & Dining,UK,0,0
+MER-00002593,Gas Station,USA,1,0
+MER-00002594,Home Improvement,Spain,0,0
+MER-00002595,Gas Station,Canada,0,0
+MER-00002596,Utilities & Telecom,USA,1,0
+MER-00002597,Restaurant & Dining,USA,1,0
+MER-00002598,Online Retail,USA,1,0
+MER-00002599,Healthcare & Pharmacy,USA,1,0
+MER-00002600,Hotel & Lodging,USA,1,0
+MER-00002601,Grocery & Supermarket,Netherlands,0,0
+MER-00002602,Gas Station,Spain,0,0
+MER-00002603,Electronics & Technology,USA,1,0
+MER-00002604,Travel & Airlines,UAE,0,0
+MER-00002605,Utilities & Telecom,Italy,0,0
+MER-00002606,Electronics & Technology,Italy,0,0
+MER-00002607,Auto & Transportation,USA,1,0
+MER-00002608,Hotel & Lodging,USA,1,0
+MER-00002609,Online Retail,Italy,0,0
+MER-00002610,Healthcare & Pharmacy,USA,1,0
+MER-00002611,Online Retail,Germany,0,0
+MER-00002612,Electronics & Technology,UK,0,0
+MER-00002613,Restaurant & Dining,Mexico,0,0
+MER-00002614,Grocery & Supermarket,Australia,0,0
+MER-00002615,Online Retail,Germany,0,0
+MER-00002616,Restaurant & Dining,Mexico,0,0
+MER-00002617,Online Retail,Mexico,0,0
+MER-00002618,Online Retail,Nigeria,0,1
+MER-00002619,Gas Station,USA,1,0
+MER-00002620,Clothing & Apparel,UK,0,0
+MER-00002621,Entertainment & Streaming,Australia,0,0
+MER-00002622,Auto & Transportation,UK,0,0
+MER-00002623,Travel & Airlines,Australia,0,0
+MER-00002624,Restaurant & Dining,USA,1,0
+MER-00002625,Hotel & Lodging,USA,1,0
+MER-00002626,Grocery & Supermarket,UK,0,0
+MER-00002627,Travel & Airlines,USA,1,0
+MER-00002628,Auto & Transportation,Netherlands,0,0
+MER-00002629,Electronics & Technology,USA,1,0
+MER-00002630,Home Improvement,China,0,1
+MER-00002631,Gas Station,USA,1,0
+MER-00002632,Grocery & Supermarket,Germany,0,0
+MER-00002633,Entertainment & Streaming,Netherlands,0,0
+MER-00002634,Electronics & Technology,India,0,0
+MER-00002635,Restaurant & Dining,UK,0,0
+MER-00002636,Travel & Airlines,USA,1,0
+MER-00002637,Online Retail,Canada,0,0
+MER-00002638,Healthcare & Pharmacy,Canada,0,0
+MER-00002639,Clothing & Apparel,USA,1,0
+MER-00002640,Entertainment & Streaming,USA,1,0
+MER-00002641,Travel & Airlines,Brazil,0,0
+MER-00002642,Entertainment & Streaming,Canada,0,0
+MER-00002643,Entertainment & Streaming,USA,1,0
+MER-00002644,Grocery & Supermarket,Spain,0,0
+MER-00002645,Electronics & Technology,Germany,0,0
+MER-00002646,Home Improvement,USA,1,0
+MER-00002647,Grocery & Supermarket,Germany,0,0
+MER-00002648,Healthcare & Pharmacy,USA,1,0
+MER-00002649,Grocery & Supermarket,Spain,0,0
+MER-00002650,Travel & Airlines,Canada,0,0
+MER-00002651,Hotel & Lodging,USA,1,0
+MER-00002652,Restaurant & Dining,USA,1,0
+MER-00002653,Grocery & Supermarket,Australia,0,0
+MER-00002654,Restaurant & Dining,USA,1,0
+MER-00002655,Clothing & Apparel,USA,1,0
+MER-00002656,Travel & Airlines,Italy,0,0
+MER-00002657,Restaurant & Dining,Japan,0,0
+MER-00002658,Clothing & Apparel,USA,1,0
+MER-00002659,Home Improvement,USA,1,0
+MER-00002660,Healthcare & Pharmacy,USA,1,0
+MER-00002661,Gas Station,USA,1,0
+MER-00002662,Travel & Airlines,USA,1,0
+MER-00002663,Restaurant & Dining,USA,1,0
+MER-00002664,Grocery & Supermarket,USA,1,0
+MER-00002665,Utilities & Telecom,USA,1,0
+MER-00002666,Grocery & Supermarket,UK,0,0
+MER-00002667,Restaurant & Dining,USA,1,0
+MER-00002668,Restaurant & Dining,USA,1,0
+MER-00002669,Restaurant & Dining,USA,1,0
+MER-00002670,Gas Station,China,0,1
+MER-00002671,Travel & Airlines,USA,1,0
+MER-00002672,Electronics & Technology,USA,1,0
+MER-00002673,Gas Station,USA,1,0
+MER-00002674,Electronics & Technology,Netherlands,0,0
+MER-00002675,Hotel & Lodging,UK,0,0
+MER-00002676,Utilities & Telecom,USA,1,0
+MER-00002677,Travel & Airlines,USA,1,0
+MER-00002678,Clothing & Apparel,UK,0,0
+MER-00002679,Restaurant & Dining,USA,1,0
+MER-00002680,Entertainment & Streaming,China,0,1
+MER-00002681,Gas Station,USA,1,0
+MER-00002682,Grocery & Supermarket,USA,1,0
+MER-00002683,Entertainment & Streaming,Germany,0,0
+MER-00002684,Entertainment & Streaming,USA,1,0
+MER-00002685,Travel & Airlines,Germany,0,0
+MER-00002686,Clothing & Apparel,Spain,0,0
+MER-00002687,Entertainment & Streaming,Australia,0,0
+MER-00002688,Travel & Airlines,UK,0,0
+MER-00002689,Hotel & Lodging,USA,1,0
+MER-00002690,Electronics & Technology,Canada,0,0
+MER-00002691,Gas Station,Australia,0,0
+MER-00002692,Restaurant & Dining,USA,1,0
+MER-00002693,Restaurant & Dining,USA,1,0
+MER-00002694,Healthcare & Pharmacy,Germany,0,0
+MER-00002695,Home Improvement,USA,1,0
+MER-00002696,Grocery & Supermarket,USA,1,0
+MER-00002697,Gas Station,USA,1,0
+MER-00002698,Gas Station,UK,0,0
+MER-00002699,Grocery & Supermarket,Germany,0,0
+MER-00002700,Electronics & Technology,USA,1,0
+MER-00002701,Auto & Transportation,USA,1,0
+MER-00002702,Healthcare & Pharmacy,USA,1,0
+MER-00002703,Travel & Airlines,USA,1,0
+MER-00002704,Home Improvement,USA,1,0
+MER-00002705,Clothing & Apparel,Australia,0,0
+MER-00002706,Restaurant & Dining,USA,1,0
+MER-00002707,Gas Station,USA,1,0
+MER-00002708,Restaurant & Dining,USA,1,0
+MER-00002709,Electronics & Technology,France,0,0
+MER-00002710,Entertainment & Streaming,UK,0,0
+MER-00002711,Online Retail,USA,1,0
+MER-00002712,Grocery & Supermarket,USA,1,0
+MER-00002713,Electronics & Technology,USA,1,0
+MER-00002714,Hotel & Lodging,USA,1,0
+MER-00002715,Online Retail,USA,1,0
+MER-00002716,Auto & Transportation,Canada,0,0
+MER-00002717,Gas Station,Australia,0,0
+MER-00002718,Restaurant & Dining,Australia,0,0
+MER-00002719,Restaurant & Dining,USA,1,0
+MER-00002720,Auto & Transportation,UK,0,0
+MER-00002721,Clothing & Apparel,Romania,0,1
+MER-00002722,Healthcare & Pharmacy,Germany,0,0
+MER-00002723,Online Retail,Germany,0,0
+MER-00002724,Grocery & Supermarket,Canada,0,0
+MER-00002725,Clothing & Apparel,USA,1,0
+MER-00002726,Grocery & Supermarket,USA,1,0
+MER-00002727,Grocery & Supermarket,USA,1,0
+MER-00002728,Online Retail,Netherlands,0,0
+MER-00002729,Hotel & Lodging,UK,0,0
+MER-00002730,Healthcare & Pharmacy,France,0,0
+MER-00002731,Hotel & Lodging,USA,1,0
+MER-00002732,Online Retail,UK,0,0
+MER-00002733,Online Retail,Italy,0,0
+MER-00002734,Restaurant & Dining,South Africa,0,0
+MER-00002735,Gas Station,USA,1,0
+MER-00002736,Restaurant & Dining,USA,1,0
+MER-00002737,Grocery & Supermarket,USA,1,0
+MER-00002738,Gas Station,USA,1,0
+MER-00002739,Grocery & Supermarket,Australia,0,0
+MER-00002740,Clothing & Apparel,USA,1,0
+MER-00002741,Healthcare & Pharmacy,Russia,0,1
+MER-00002742,Restaurant & Dining,Brazil,0,0
+MER-00002743,Healthcare & Pharmacy,USA,1,0
+MER-00002744,Electronics & Technology,USA,1,0
+MER-00002745,Clothing & Apparel,UK,0,0
+MER-00002746,Entertainment & Streaming,Canada,0,0
+MER-00002747,Online Retail,Germany,0,0
+MER-00002748,Gas Station,UK,0,0
+MER-00002749,Auto & Transportation,Italy,0,0
+MER-00002750,Grocery & Supermarket,Nigeria,0,1
+MER-00002751,Auto & Transportation,USA,1,0
+MER-00002752,Home Improvement,Canada,0,0
+MER-00002753,Online Retail,Brazil,0,0
+MER-00002754,Online Retail,Italy,0,0
+MER-00002755,Grocery & Supermarket,USA,1,0
+MER-00002756,Home Improvement,USA,1,0
+MER-00002757,Travel & Airlines,Germany,0,0
+MER-00002758,Grocery & Supermarket,USA,1,0
+MER-00002759,Restaurant & Dining,USA,1,0
+MER-00002760,Hotel & Lodging,USA,1,0
+MER-00002761,Online Retail,India,0,0
+MER-00002762,Restaurant & Dining,USA,1,0
+MER-00002763,Online Retail,Italy,0,0
+MER-00002764,Restaurant & Dining,Australia,0,0
+MER-00002765,Home Improvement,Canada,0,0
+MER-00002766,Gas Station,Italy,0,0
+MER-00002767,Online Retail,Germany,0,0
+MER-00002768,Clothing & Apparel,UK,0,0
+MER-00002769,Online Retail,USA,1,0
+MER-00002770,Travel & Airlines,USA,1,0
+MER-00002771,Travel & Airlines,France,0,0
+MER-00002772,Entertainment & Streaming,France,0,0
+MER-00002773,Online Retail,France,0,0
+MER-00002774,Gas Station,France,0,0
+MER-00002775,Electronics & Technology,Canada,0,0
+MER-00002776,Healthcare & Pharmacy,France,0,0
+MER-00002777,Clothing & Apparel,UK,0,0
+MER-00002778,Restaurant & Dining,USA,1,0
+MER-00002779,Restaurant & Dining,USA,1,0
+MER-00002780,Grocery & Supermarket,Australia,0,0
+MER-00002781,Grocery & Supermarket,USA,1,0
+MER-00002782,Online Retail,India,0,0
+MER-00002783,Entertainment & Streaming,USA,1,0
+MER-00002784,Grocery & Supermarket,UK,0,0
+MER-00002785,Grocery & Supermarket,Netherlands,0,0
+MER-00002786,Online Retail,China,0,1
+MER-00002787,Entertainment & Streaming,Netherlands,0,0
+MER-00002788,Grocery & Supermarket,Italy,0,0
+MER-00002789,Hotel & Lodging,USA,1,0
+MER-00002790,Restaurant & Dining,USA,1,0
+MER-00002791,Gas Station,USA,1,0
+MER-00002792,Education,USA,1,0
+MER-00002793,Clothing & Apparel,Netherlands,0,0
+MER-00002794,Gas Station,Japan,0,0
+MER-00002795,Online Retail,USA,1,0
+MER-00002796,Restaurant & Dining,France,0,0
+MER-00002797,Online Retail,Australia,0,0
+MER-00002798,Gas Station,USA,1,0
+MER-00002799,Grocery & Supermarket,Australia,0,0
+MER-00002800,Online Retail,South Korea,0,0
+MER-00002801,Healthcare & Pharmacy,USA,1,0
+MER-00002802,Online Retail,USA,1,0
+MER-00002803,Gas Station,USA,1,0
+MER-00002804,Hotel & Lodging,Australia,0,0
+MER-00002805,Electronics & Technology,France,0,0
+MER-00002806,Restaurant & Dining,UK,0,0
+MER-00002807,Home Improvement,USA,1,0
+MER-00002808,Gas Station,Italy,0,0
+MER-00002809,Online Retail,USA,1,0
+MER-00002810,Grocery & Supermarket,India,0,0
+MER-00002811,Entertainment & Streaming,USA,1,0
+MER-00002812,Home Improvement,Canada,0,0
+MER-00002813,Hotel & Lodging,Canada,0,0
+MER-00002814,Online Retail,Italy,0,0
+MER-00002815,Hotel & Lodging,USA,1,0
+MER-00002816,Entertainment & Streaming,USA,1,0
+MER-00002817,Online Retail,UK,0,0
+MER-00002818,Clothing & Apparel,France,0,0
+MER-00002819,Restaurant & Dining,USA,1,0
+MER-00002820,Restaurant & Dining,USA,1,0
+MER-00002821,Clothing & Apparel,USA,1,0
+MER-00002822,Electronics & Technology,Italy,0,0
+MER-00002823,Grocery & Supermarket,USA,1,0
+MER-00002824,Travel & Airlines,Russia,0,1
+MER-00002825,Clothing & Apparel,USA,1,0
+MER-00002826,Travel & Airlines,USA,1,0
+MER-00002827,Grocery & Supermarket,USA,1,0
+MER-00002828,Hotel & Lodging,France,0,0
+MER-00002829,Grocery & Supermarket,France,0,0
+MER-00002830,Gas Station,Australia,0,0
+MER-00002831,Grocery & Supermarket,USA,1,0
+MER-00002832,Clothing & Apparel,USA,1,0
+MER-00002833,Hotel & Lodging,USA,1,0
+MER-00002834,Online Retail,USA,1,0
+MER-00002835,Online Retail,USA,1,0
+MER-00002836,Travel & Airlines,Canada,0,0
+MER-00002837,Grocery & Supermarket,USA,1,0
+MER-00002838,Online Retail,Mexico,0,0
+MER-00002839,Online Retail,UK,0,0
+MER-00002840,Hotel & Lodging,Netherlands,0,0
+MER-00002841,Restaurant & Dining,Canada,0,0
+MER-00002842,Clothing & Apparel,Germany,0,0
+MER-00002843,Online Retail,Australia,0,0
+MER-00002844,Gas Station,USA,1,0
+MER-00002845,Hotel & Lodging,USA,1,0
+MER-00002846,Online Retail,India,0,0
+MER-00002847,Gas Station,USA,1,0
+MER-00002848,Clothing & Apparel,Russia,0,1
+MER-00002849,Hotel & Lodging,USA,1,0
+MER-00002850,Electronics & Technology,Germany,0,0
+MER-00002851,Electronics & Technology,Italy,0,0
+MER-00002852,Online Retail,Australia,0,0
+MER-00002853,Auto & Transportation,Spain,0,0
+MER-00002854,Grocery & Supermarket,USA,1,0
+MER-00002855,Gas Station,China,0,1
+MER-00002856,Gas Station,Canada,0,0
+MER-00002857,Gas Station,USA,1,0
+MER-00002858,Electronics & Technology,India,0,0
+MER-00002859,Grocery & Supermarket,Netherlands,0,0
+MER-00002860,Gas Station,Germany,0,0
+MER-00002861,Gas Station,USA,1,0
+MER-00002862,Electronics & Technology,Netherlands,0,0
+MER-00002863,Clothing & Apparel,Spain,0,0
+MER-00002864,Grocery & Supermarket,UK,0,0
+MER-00002865,Grocery & Supermarket,USA,1,0
+MER-00002866,Grocery & Supermarket,Australia,0,0
+MER-00002867,Healthcare & Pharmacy,Netherlands,0,0
+MER-00002868,Online Retail,USA,1,0
+MER-00002869,Electronics & Technology,USA,1,0
+MER-00002870,Clothing & Apparel,Spain,0,0
+MER-00002871,Restaurant & Dining,Brazil,0,0
+MER-00002872,Restaurant & Dining,USA,1,0
+MER-00002873,Gas Station,Canada,0,0
+MER-00002874,Restaurant & Dining,USA,1,0
+MER-00002875,Entertainment & Streaming,Spain,0,0
+MER-00002876,Online Retail,Italy,0,0
+MER-00002877,Healthcare & Pharmacy,USA,1,0
+MER-00002878,Travel & Airlines,Australia,0,0
+MER-00002879,Clothing & Apparel,USA,1,0
+MER-00002880,Hotel & Lodging,UK,0,0
+MER-00002881,Gas Station,India,0,0
+MER-00002882,Home Improvement,Brazil,0,0
+MER-00002883,Healthcare & Pharmacy,USA,1,0
+MER-00002884,Online Retail,Netherlands,0,0
+MER-00002885,Gas Station,USA,1,0
+MER-00002886,Healthcare & Pharmacy,USA,1,0
+MER-00002887,Hotel & Lodging,USA,1,0
+MER-00002888,Online Retail,UK,0,0
+MER-00002889,Restaurant & Dining,Canada,0,0
+MER-00002890,Healthcare & Pharmacy,USA,1,0
+MER-00002891,Grocery & Supermarket,UK,0,0
+MER-00002892,Travel & Airlines,USA,1,0
+MER-00002893,Utilities & Telecom,USA,1,0
+MER-00002894,Home Improvement,Canada,0,0
+MER-00002895,Restaurant & Dining,USA,1,0
+MER-00002896,Online Retail,USA,1,0
+MER-00002897,Clothing & Apparel,France,0,0
+MER-00002898,Healthcare & Pharmacy,UK,0,0
+MER-00002899,Restaurant & Dining,USA,1,0
+MER-00002900,Restaurant & Dining,USA,1,0
+MER-00002901,Grocery & Supermarket,USA,1,0
+MER-00002902,Clothing & Apparel,Russia,0,1
+MER-00002903,Grocery & Supermarket,USA,1,0
+MER-00002904,Restaurant & Dining,Japan,0,0
+MER-00002905,Restaurant & Dining,Australia,0,0
+MER-00002906,Clothing & Apparel,Japan,0,0
+MER-00002907,Grocery & Supermarket,Brazil,0,0
+MER-00002908,Grocery & Supermarket,Italy,0,0
+MER-00002909,Home Improvement,USA,1,0
+MER-00002910,Gas Station,USA,1,0
+MER-00002911,Gas Station,France,0,0
+MER-00002912,Travel & Airlines,USA,1,0
+MER-00002913,Gas Station,Canada,0,0
+MER-00002914,Healthcare & Pharmacy,USA,1,0
+MER-00002915,Home Improvement,UK,0,0
+MER-00002916,Home Improvement,Australia,0,0
+MER-00002917,Clothing & Apparel,Spain,0,0
+MER-00002918,Home Improvement,USA,1,0
+MER-00002919,Home Improvement,Australia,0,0
+MER-00002920,Gas Station,Canada,0,0
+MER-00002921,Hotel & Lodging,USA,1,0
+MER-00002922,Online Retail,USA,1,0
+MER-00002923,Online Retail,USA,1,0
+MER-00002924,Restaurant & Dining,USA,1,0
+MER-00002925,Hotel & Lodging,Italy,0,0
+MER-00002926,Restaurant & Dining,USA,1,0
+MER-00002927,Restaurant & Dining,UK,0,0
+MER-00002928,Online Retail,USA,1,0
+MER-00002929,Electronics & Technology,France,0,0
+MER-00002930,Entertainment & Streaming,USA,1,0
+MER-00002931,Gas Station,Germany,0,0
+MER-00002932,Clothing & Apparel,France,0,0
+MER-00002933,Grocery & Supermarket,USA,1,0
+MER-00002934,Restaurant & Dining,USA,1,0
+MER-00002935,Grocery & Supermarket,South Africa,0,0
+MER-00002936,Hotel & Lodging,USA,1,0
+MER-00002937,Home Improvement,Italy,0,0
+MER-00002938,Grocery & Supermarket,France,0,0
+MER-00002939,Hotel & Lodging,USA,1,0
+MER-00002940,Electronics & Technology,Mexico,0,0
+MER-00002941,Hotel & Lodging,USA,1,0
+MER-00002942,Clothing & Apparel,Canada,0,0
+MER-00002943,Travel & Airlines,USA,1,0
+MER-00002944,Online Retail,Canada,0,0
+MER-00002945,Grocery & Supermarket,Canada,0,0
+MER-00002946,Hotel & Lodging,USA,1,0
+MER-00002947,Gas Station,Italy,0,0
+MER-00002948,Healthcare & Pharmacy,USA,1,0
+MER-00002949,Entertainment & Streaming,USA,1,0
+MER-00002950,Online Retail,Spain,0,0
+MER-00002951,Travel & Airlines,USA,1,0
+MER-00002952,Entertainment & Streaming,Japan,0,0
+MER-00002953,Travel & Airlines,India,0,0
+MER-00002954,Restaurant & Dining,USA,1,0
+MER-00002955,Electronics & Technology,Canada,0,0
+MER-00002956,Clothing & Apparel,Germany,0,0
+MER-00002957,Hotel & Lodging,USA,1,0
+MER-00002958,Grocery & Supermarket,China,0,1
+MER-00002959,Travel & Airlines,USA,1,0
+MER-00002960,Financial Services,USA,1,0
+MER-00002961,Electronics & Technology,Romania,0,1
+MER-00002962,Electronics & Technology,USA,1,0
+MER-00002963,Hotel & Lodging,USA,1,0
+MER-00002964,Restaurant & Dining,UK,0,0
+MER-00002965,Gas Station,USA,1,0
+MER-00002966,Online Retail,Brazil,0,0
+MER-00002967,Grocery & Supermarket,UK,0,0
+MER-00002968,Home Improvement,Canada,0,0
+MER-00002969,Gas Station,France,0,0
+MER-00002970,Travel & Airlines,Nigeria,0,1
+MER-00002971,Healthcare & Pharmacy,Australia,0,0
+MER-00002972,Restaurant & Dining,USA,1,0
+MER-00002973,Clothing & Apparel,Australia,0,0
+MER-00002974,Grocery & Supermarket,Canada,0,0
+MER-00002975,Entertainment & Streaming,India,0,0
+MER-00002976,Online Retail,Romania,0,1
+MER-00002977,Gas Station,Nigeria,0,1
+MER-00002978,Restaurant & Dining,Germany,0,0
+MER-00002979,Gas Station,Australia,0,0
+MER-00002980,Grocery & Supermarket,USA,1,0
+MER-00002981,Healthcare & Pharmacy,Netherlands,0,0
+MER-00002982,Grocery & Supermarket,USA,1,0
+MER-00002983,Financial Services,UK,0,0
+MER-00002984,Restaurant & Dining,Mexico,0,0
+MER-00002985,Auto & Transportation,Nigeria,0,1
+MER-00002986,Home Improvement,Brazil,0,0
+MER-00002987,Online Retail,USA,1,0
+MER-00002988,Hotel & Lodging,France,0,0
+MER-00002989,Online Retail,Canada,0,0
+MER-00002990,Restaurant & Dining,USA,1,0
+MER-00002991,Financial Services,USA,1,0
+MER-00002992,Clothing & Apparel,USA,1,0
+MER-00002993,Restaurant & Dining,Canada,0,0
+MER-00002994,Restaurant & Dining,France,0,0
+MER-00002995,Healthcare & Pharmacy,Australia,0,0
+MER-00002996,Gas Station,USA,1,0
+MER-00002997,Hotel & Lodging,UK,0,0
+MER-00002998,Gas Station,USA,1,0
+MER-00002999,Online Retail,UK,0,0
+MER-00003000,Gas Station,Netherlands,0,0
