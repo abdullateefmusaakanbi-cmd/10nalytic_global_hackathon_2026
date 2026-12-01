@@ -66,7 +66,7 @@ Measures are calculated on demand, so every visual responds to the slicers. The 
 - **Trends.** The screenshots show the fraud rate at 2.1%, which is stable across the year with no sustained rise. Month-to-month movement is within normal variation.
 - Risk flags by category. High-risk country share is highest in Hotel & Lodging (38%), Auto & Transportation (38%), and Utilities & Telecom (38%), though Utilities has only 24 cases, so that figure is less reliable.
 
-![image alt](https://github.com/abdullateefmusaakanbi-cmd/10nalytic_global_hackathon_2026/blob/5ad9a40a918254f612936a7777220928a97dfa85/Screenshot%202026-11-30%20154455.png)
+![image alt](https://github.com/abdullateefmusaakanbi-cmd/10nalytic_global_hackathon_2026/blob/bbe9baed77142ac0ed00117464e00be862724c8a/images/Screenshot%202026-11-30%20154455.png)
 
 ![image alt](https://github.com/abdullateefmusaakanbi-cmd/10nalytic_global_hackathon_2026/blob/6c933132c980a8bb848e0136c23c6fb4fa4237ae/Screenshot%202026-11-30%20155031.png)
 
