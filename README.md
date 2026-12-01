@@ -68,7 +68,7 @@ Measures are calculated on demand, so every visual responds to the slicers. The 
 
 ![image alt](https://github.com/abdullateefmusaakanbi-cmd/10nalytic_global_hackathon_2026/blob/bbe9baed77142ac0ed00117464e00be862724c8a/images/Screenshot%202026-11-30%20154455.png)
 
-![image alt](https://github.com/abdullateefmusaakanbi-cmd/10nalytic_global_hackathon_2026/blob/6c933132c980a8bb848e0136c23c6fb4fa4237ae/Screenshot%202026-11-30%20155031.png)
+![image alt](https://github.com/abdullateefmusaakanbi-cmd/10nalytic_global_hackathon_2026/blob/52e17bebf513fd8588d7754605ca3a9acfe5401f/images/Screenshot%202026-11-30%20155031.png)
 
 The fraud report does not contain any environmental data, so the decisions below link the two themes through the card lifecycle, which the report does cover. The environmental benefits are directional. Quantifying them would need inputs the dataset lacks, such as card manufacturing and courier emissions per replacement.
 
