@@ -33,7 +33,7 @@ The model follows a star schema, with one fact table at the centre and three dim
 | fact_transactions[merchant_id] → dim_merchant[merchant_id] | Many to one | Filter transactions by merchant category and country|
 | fact_transactions[transaction_date] → dim_date[Date] | Many to one | Analyse by month, quarter, and weekday |
 
-![image alt](Screenshot 2026-11-30 153156.png)
+![image alt](https://github.com/abdullateefmusaakanbi-cmd/10nalytic_global_hackathon_2026/blob/28e74ac19ec797584173604b955b6e15265c0f88/Screenshot%202026-11-30%20153156.png)
 
 Filters flow from the dimension tables to the fact table, so a slicer such as Merchant Category or Customer Gender narrows every visual on the page.
 dim_date is marked as the date table, which lets time-based measures, such as month-over-month change, work correctly. dim_merchant also contains country
