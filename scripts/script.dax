@@ -1,0 +1,107 @@
+// =====================================================================
+// DAX MEASURES - Fraud Analytics model
+// Create each measure with: Home > New measure (or right-click the table)
+// Put the measure in the table named in the comment above it.
+// Table names must match the Power Query names exactly.
+// =====================================================================
+
+// ---------- Volume and fraud counts (table: fact_transactions) ----------
+Total Transactions =
+COUNTROWS ( fact_transactions )
+
+Fraud Transactions =
+CALCULATE ( [Total Transactions], fact_transactions[is_fraud] = 1 )
+
+Legitimate Transactions =
+CALCULATE ( [Total Transactions], fact_transactions[is_fraud] = 0 )
+
+Fraud Rate =
+DIVIDE ( [Fraud Transactions], [Total Transactions] )
+
+Distinct Customers =
+DISTINCTCOUNT ( fact_transactions[customer_id] )
+
+Distinct Merchants =
+DISTINCTCOUNT ( fact_transactions[merchant_id] )
+
+Customers with Fraud =
+CALCULATE ( DISTINCTCOUNT ( fact_transactions[customer_id] ), fact_transactions[is_fraud] = 1 )
+
+% Customers with Fraud =
+DIVIDE ( [Customers with Fraud], [Distinct Customers] )
+
+// ---------- Value and loss ----------
+Total Transaction Value =
+SUM ( fact_transactions[transaction_amount] )
+
+Fraud Transaction Value =
+CALCULATE ( [Total Transaction Value], fact_transactions[is_fraud] = 1 )
+
+Fraud Loss =
+SUM ( fact_transactions[fraud_amount_lost] )
+
+Fraud Loss Rate (% of Value) =
+DIVIDE ( [Fraud Loss], [Total Transaction Value] )
+
+Avg Fraud Amount =
+DIVIDE ( [Fraud Transaction Value], [Fraud Transactions] )
+
+Avg Loss per Fraud =
+DIVIDE ( [Fraud Loss], [Fraud Transactions] )
+
+Share of Fraud Loss =
+// Share of loss within whatever fraud_type level the visual shows
+DIVIDE (
+    [Fraud Loss],
+    CALCULATE ( [Fraud Loss], REMOVEFILTERS ( fact_transactions[fraud_type] ) )
+)
+
+// ---------- Baselines and comparisons ----------
+Overall Fraud Rate (Baseline) =
+// Ignores all slicers and filters: the whole-dataset benchmark
+CALCULATE ( [Fraud Rate], REMOVEFILTERS () )
+
+Fraud Rate Lift vs Baseline =
+DIVIDE ( [Fraud Rate], [Overall Fraud Rate (Baseline)] )
+
+Domestic Fraud Rate =
+CALCULATE ( [Fraud Rate], fact_transactions[is_domestic] = 1 )
+
+Foreign Fraud Rate =
+CALCULATE ( [Fraud Rate], fact_transactions[is_domestic] = 0 )
+
+Foreign vs Domestic Multiple =
+DIVIDE ( [Foreign Fraud Rate], [Domestic Fraud Rate] )
+
+High-Risk Country Share of Fraud =
+DIVIDE (
+    CALCULATE ( [Fraud Transactions], fact_transactions[is_high_risk_country] = 1 ),
+    [Fraud Transactions]
+)
+
+Night Fraud Rate (00-05) =
+CALCULATE ( [Fraud Rate], fact_transactions[transaction_hour] <= 5 )
+
+Fraud Rate excl. Conflicting Labels =
+// Sensitivity check: drops rows where fraud_type contradicts card_present
+CALCULATE ( [Fraud Rate], fact_transactions[fraud_type_conflict] = 0 )
+
+// ---------- Time intelligence (requires dim_date marked as the Date table) ----------
+Fraud Rate Prior Month =
+CALCULATE ( [Fraud Rate], DATEADD ( dim_date[Date], -1, MONTH ) )
+
+Fraud Rate MoM Change (pts) =
+[Fraud Rate] - [Fraud Rate Prior Month]
+
+// ---------- Display helpers ----------
+Fraud Alert Status =
+VAR r = [Fraud Rate]
+RETURN
+    SWITCH (
+        TRUE (),
+        ISBLANK ( r ), "No data",
+        r >= 0.05, "High",
+        r >= 0.03, "Elevated",
+        "Normal"
+    )
+
